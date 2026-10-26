@@ -4,7 +4,7 @@
     "links": {
       "features": "Fitur",
       "howItWorks": "Cara kerja",
-      "pricing": "Gratis",
+      "pricing": "Harga",
       "getApp": "Dapatkan aplikasi",
       "downloadApp": "Unduh aplikasi",
       "faq": "FAQ"
@@ -14,8 +14,8 @@
     "badge": "Tersedia sekarang di iOS dan Web",
     "titleLine1": "Pelajari kata-kata",
     "titleLine2": "yang benar-benar kamu butuhkan",
-    "subtitle": "Tambahkan kata yang ingin kamu pelajari, lalu AI melengkapi terjemahan, transkripsi, dan contoh kalimat. Latih di 6 mode permainan, dalam 40+ bahasa.",
-    "freeNote": "Gratis. Tanpa iklan. Tanpa langganan.",
+    "subtitle": "Tambahkan kata yang ingin kamu pelajari, lalu AI melengkapi terjemahan, transkripsi, dan contoh kalimat. Latih di 7 mode permainan, dalam 40+ bahasa.",
+    "freeNote": "Gratis untuk mulai. Tanpa iklan.",
     "webAppButton": "Coba Aplikasi Web",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
@@ -35,16 +35,26 @@
     "sectionTitle": "Baru di Calleo",
     "items": [
       {
+        "title": "Susun: rangkai kembali kalimatnya",
+        "tag": "PRO",
+        "description": "Mode latihan baru untuk kalimat nyata. Kamu melihat terjemahan contoh kalimat yang memakai kata dari set kamu, lalu menyusunnya kembali dari balok kata dengan urutan yang benar. Beberapa kata pengecoh ikut dicampurkan, jadi kamu tidak bisa sampai ke jawaban hanya dengan eliminasi. Susun adalah langkah terakhir dari putaran penuh dan tersedia dengan Calleo PRO."
+      },
+      {
+        "title": "Tutor: pakai kata-katamu dalam percakapan nyata",
+        "tag": "PRO · Beta",
+        "description": "Pilih adegan, seperti memesan di kafe atau check-in di hotel, dan Tutor memerankan pihak lain, sesuai levelmu. Ketik atau ucapkan balasanmu dan selesaikan adegan dengan kata-kata dari set kamu. Kesalahan dikoreksi dengan lembut tanpa menghentikan adegan, dan di akhir kamu melihat kata mana yang sudah kamu pakai, apa yang perlu dilihat lagi, dan kata baru untuk ditambahkan ke set kamu. Tutor masih Beta di aplikasi iOS dan tersedia dengan Calleo PRO."
+      },
+      {
         "title": "Dengarkan. Tulis. Dua cara baru berlatih.",
         "description": "Selain kartu flash, kuis, dan pencocokan, Calleo kini mengujimu seperti percakapan nyata. Mode Mendengarkan memutar kata secara lisan dan kamu mengenalinya, melatih telingamu, bukan hanya matamu. Mode Menulis membaliknya: kamu melihat terjemahan dan mengetik kata dari ingatan, membangun daya ingat sungguhan alih-alih menebak pilihan ganda."
       },
       {
         "title": "Buat set dalam hitungan detik, bukan menit",
-        "description": "Mengetik daftar kata adalah bagian yang membosankan, jadi lewati saja. Dengan Buat Cepat, ketik topik seperti “restoran” atau “perjalanan”, pindai foto menu, papan tanda, atau halaman buku, atau tempel artikel, lirik lagu, atau obrolan, dan AI membuat set kosakata siap pakai. Sudah punya set yang sedang dikerjakan? Hasilkan lebih banyak kata terkait dengan satu ketukan, dan Calleo otomatis melewati kata yang sudah kamu punya."
+        "description": "Mengetik daftar kata adalah bagian yang membosankan, jadi lewati saja. Dengan Buat Cepat, ketik topik seperti “restoran” atau “perjalanan”, pindai foto menu, papan tanda, atau halaman buku, atau tempel artikel, lirik lagu, atau obrolan, dan AI membuat set kosakata siap pakai. Sudah punya set yang sedang dikerjakan? Hasilkan lebih banyak kata terkait dengan satu ketukan, dan Calleo otomatis melewati kata yang sudah kamu punya. Topik gratis; memindai, menempel, dan menambah ke set tersedia dengan PRO."
       },
       {
         "title": "Belajar: jalur terpandu dari kata pertamamu hingga fasih",
-        "description": "Bingung mau belajar apa selanjutnya? Belajar adalah kurikulum terstruktur yang mencakup keenam level CEFR, dari A1 hingga C2, dimulai dengan salam dan angka lalu berkembang ke pekerjaan, perjalanan, dan topik abstrak. Setiap langkah adalah set terfokus yang dibuat khusus untukmu. Selesaikan putaran penuh (keenam mode latihan berturut-turut, dan kata yang salah muncul lagi di mode berikutnya), lalu set berikutnya terbuka."
+        "description": "Bingung mau belajar apa selanjutnya? Belajar adalah kurikulum terstruktur yang mencakup keenam level CEFR, dari A1 hingga C2, dimulai dengan salam dan angka lalu berkembang ke pekerjaan, perjalanan, dan topik abstrak. Setiap langkah adalah set terfokus yang dibuat khusus untukmu. Selesaikan putaran penuh (semua mode latihan berturut-turut, dan kata yang salah muncul lagi di mode berikutnya), lalu set berikutnya terbuka. Akun gratis mendapat dua set Belajar per hari; dengan PRO tanpa batas."
       }
     ],
     "quickGenerate": {
@@ -65,23 +75,25 @@
     "tiles": {
       "learnYourWay": {
         "title": "Belajar sesuai gayamu",
-        "description": "Pilih dari 6 mode pembelajaran interaktif yang cocok dengan gaya belajarmu.",
+        "description": "Pilih dari 7 mode pembelajaran interaktif yang cocok dengan gaya belajarmu.",
         "modes": [
           "Kartu Flash",
           "Cocokkan",
           "Kuis",
           "Isi Bagian Kosong",
           "Menyimak",
-          "Menulis"
+          "Menulis",
+          "Susun"
         ],
-        "label": "6 mode",
+        "label": "7 mode",
         "hints": [
           "Balik untuk melihat",
           "Hubungkan pasangan",
           "Pilihan ganda",
           "Lengkapi kalimat",
           "Dengar lalu pilih",
-          "Ketik dari ingatan"
+          "Ketik dari ingatan",
+          "Susun kalimat"
         ]
       },
       "aiPowered": {
@@ -129,7 +141,7 @@
       },
       {
         "title": "Pilih permainan",
-        "desc": "Pilih dari 6 mode permainan seru yang membuat belajar terasa seperti bermain."
+        "desc": "Pilih dari 7 mode permainan seru yang membuat belajar terasa seperti bermain."
       },
       {
         "title": "Lacak progres",
@@ -222,22 +234,82 @@
     "pauseLabel": "Jeda rotasi otomatis"
   },
   "pricing": {
-    "sectionTitle": "Gratis,",
-    "sectionSubtitle": "Tanpa iklan. Tanpa langganan. Tanpa pembelian dalam aplikasi.",
-    "planName": "Semuanya sudah termasuk",
-    "planDescription": "Semua fitur di bawah terbuka untuk siapa saja. Tidak ada paket berbayar untuk ditingkatkan.",
-    "features": [
-      "Set kata tanpa batas",
-      "Keenam mode latihan",
-      "Terjemahan, transkripsi, dan contoh dari AI",
-      "Jalur CEFR, A1 sampai C2",
-      "Kode berbagi untuk set kamu",
-      "Sinkronisasi antara iOS dan web"
-    ],
-    "ctaButton": "Mulai",
     "sectionLabel": "Harga",
-    "sectionTitleAccent": "sungguhan.",
-    "planLabel": "Satu paket"
+    "sectionTitle": "Gratis,",
+    "sectionTitleAccent": "atau PRO.",
+    "sectionSubtitle": "Set milikmu sendiri dan latihannya tetap gratis, tanpa iklan. PRO menambahkan kalimat nyata, suara alami, dan tanpa batas harian.",
+    "plans": [
+      {
+        "label": "Bulanan",
+        "price": "$4.99",
+        "per": "/ bulan"
+      },
+      {
+        "label": "Tahunan",
+        "price": "$29.99",
+        "per": "/ tahun",
+        "note": "Hemat 50%"
+      }
+    ],
+    "trialNote": "Setiap paket dimulai dengan 7 hari gratis. Batalkan sebelum uji coba berakhir dan kamu tidak membayar apa pun.",
+    "tableLabel": "Bandingkan",
+    "free": "Gratis",
+    "included": "Termasuk",
+    "notIncluded": "Tidak termasuk",
+    "beta": "Beta",
+    "rows": [
+      {
+        "title": "Buat dan latih set",
+        "hint": "Kartu Flash, Cocokkan, Kuis, Menyimak, dan Menulis, dengan terjemahan AI",
+        "free": true,
+        "pro": true
+      },
+      {
+        "title": "Contoh kalimat",
+        "hint": "Kalimat untuk setiap kata di set kamu, ditulis sesuai levelmu",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Isi Bagian Kosong dan Susun",
+        "hint": "Dua mode untuk melatih kata-katamu dalam kalimat nyata",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Tutor",
+        "beta": true,
+        "hint": "Percakapan bermain peran yang disusun dari kata-kata di set kamu",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Suara",
+        "hint": "Kata dan kalimat dibacakan seperti orang mengucapkannya",
+        "free": "Standar",
+        "pro": "Alami"
+      },
+      {
+        "title": "Set dari foto atau teks",
+        "hint": "Pindai menu atau halaman, tempel artikel, atau tambah kata ke set kamu",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Belajar",
+        "hint": "Set siap pakai sesuai levelmu, selangkah demi selangkah",
+        "free": "2 per hari",
+        "pro": "Tanpa batas"
+      },
+      {
+        "title": "Pelindung Beruntun",
+        "hint": "Lewatkan sehari, beruntunmu tetap aman",
+        "free": false,
+        "pro": "2 per minggu"
+      }
+    ],
+    "ctaButton": "Coba PRO gratis selama 7 hari",
+    "fine": "PRO dijual di aplikasi iOS dan diperpanjang otomatis hingga kamu membatalkannya di pengaturan App Store, paling lambat 24 jam sebelum periode berakhir. Harga dalam dolar AS dan bisa berbeda di negaramu."
   },
   "faq": {
     "sectionTitle": "Pertanyaan yang sering diajukan",
@@ -268,7 +340,11 @@
       },
       {
         "q": "Mode permainan apa saja yang ditawarkan Calleo?",
-        "a": "Enam: Kartu Flash, Cocokkan, Kuis, Isi Bagian Kosong, Mendengarkan, dan Menulis. Mode Mendengarkan memutar kata untuk kamu kenali; mode Menulis memintamu mengetik kata dari ingatan."
+        "a": "Tujuh. Kartu Flash, Cocokkan, Kuis, Mendengarkan, dan Menulis gratis; Isi Bagian Kosong dan Susun tersedia dengan PRO. Mode Mendengarkan memutar kata untuk kamu kenali, mode Menulis memintamu mengetik kata dari ingatan, dan mode Susun memintamu merangkai kembali kalimat dari balok kata."
+      },
+      {
+        "q": "Apa itu Calleo PRO?",
+        "a": "Langganan opsional di aplikasi iOS. PRO menambahkan contoh kalimat di kartu flash-mu, Isi Bagian Kosong dan Susun, Tutor (Beta), suara alami, set dari foto atau teks yang ditempel, set Belajar tanpa batas, dan dua Pelindung Beruntun per minggu. Harganya $4.99 per bulan atau $29.99 per tahun, dan dimulai dengan uji coba gratis 7 hari."
       },
       {
         "q": "Bisakah saya mengimpor daftar kata dari Wordwall?",
@@ -276,7 +352,7 @@
       },
       {
         "q": "Apa itu jalur belajar CEFR?",
-        "a": "Belajar adalah kurikulum terpandu yang mencakup keenam level CEFR, dari A1 hingga C2. Selesaikan putaran penuh keenam mode latihan untuk membuka set terfokus berikutnya."
+        "a": "Belajar adalah kurikulum terpandu yang mencakup keenam level CEFR, dari A1 hingga C2. Selesaikan putaran penuh mode latihanmu untuk membuka set terfokus berikutnya. Akun gratis mendapat dua set Belajar per hari; PRO tanpa batas."
       }
     ],
     "sectionLabel": "FAQ"
@@ -287,7 +363,7 @@
     "webButton": "Buka Aplikasi Web",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
-    "disclaimer": "Gratis. Tanpa iklan. Tanpa langganan."
+    "disclaimer": "Gratis untuk mulai. Tanpa iklan."
   },
   "footer": {
     "brandName": "Calleo",
@@ -907,7 +983,7 @@
       "title": "Mode Permainan",
       "available": {
         "title": "Mode permainan apa saja yang tersedia?",
-        "intro": "Calleo punya 6 mode belajar interaktif:",
+        "intro": "Calleo punya 7 mode latihan. Isi Bagian Kosong dan Susun tersedia dengan Calleo PRO:",
         "modes": [
           {
             "bold": "Kartu Flash",
@@ -932,6 +1008,10 @@
           {
             "bold": "Menulis",
             "text": "Lihat terjemahannya dan tulis katanya dari ingatan"
+          },
+          {
+            "bold": "Susun",
+            "text": "Lihat terjemahan kalimat lalu susun kembali dari balok kata"
           }
         ]
       },
@@ -1280,7 +1360,7 @@
       "items": [
         {
           "q": "Apakah Calleo gratis?",
-          "a": "Ya. Calleo sepenuhnya gratis: tanpa iklan, tanpa langganan, tanpa pembelian dalam aplikasi."
+          "a": "Ya, untuk mulai, dan tanpa iklan. Membuat set sendiri dan melatihnya dalam lima mode itu gratis. Calleo PRO menambahkan contoh kalimat, Isi Bagian Kosong dan Susun, Tutor, suara alami, set dari foto dan teks, Belajar tanpa batas, dan Pelindung Beruntun, seharga $4.99 per bulan atau $29.99 per tahun setelah uji coba gratis 7 hari."
         },
         {
           "q": "Di platform apa saja Calleo tersedia?",
@@ -1295,8 +1375,8 @@
           "a": "Mode Tamu: Ya, sepenuhnya offline setelah unduhan awal. Dengan Akun: Memerlukan internet untuk sinkronisasi awal, kemudian akses offline terbatas (hanya data yang di-cache). Kami sedang mengerjakan mode offline penuh dengan sinkronisasi untuk pengguna akun!"
         },
         {
-          "q": "Apakah Calleo akan selalu gratis?",
-          "a": "Calleo gratis dan tidak ada paket berbayar: tanpa iklan, tanpa langganan, tanpa pembelian dalam aplikasi. Tidak ada fitur yang dikunci di balik pembayaran."
+          "q": "Apa yang terjadi pada set saya tanpa PRO?",
+          "a": "Set tetap milikmu. Membuat dan melatih set tetap gratis, dan tidak ada yang sudah kamu buat yang akan diambil jika kamu tidak pernah berlangganan atau PRO-mu berakhir."
         }
       ]
     },
@@ -1320,15 +1400,15 @@
   },
   "terms": {
     "title": "Ketentuan Layanan",
-    "lastUpdated": "Terakhir diperbarui: 18 September 2026",
+    "lastUpdated": "Terakhir diperbarui: 26 Oktober 2026",
     "sections": [
       {
         "title": "Apa yang dicakup ketentuan ini",
         "content": "Calleo adalah aplikasi belajar kosakata yang dibuat oleh pengembang independen. Ketentuan ini berlaku untuk aplikasi iOS, aplikasi web di app.calleo.xyz, dan situs ini. Dengan memakai Calleo, kamu menyetujuinya. Kalau tidak setuju, mohon jangan memakai aplikasinya."
       },
       {
-        "title": "Calleo gratis",
-        "content": "Memakai Calleo tidak memerlukan biaya. Tidak ada iklan, langganan, atau pembelian dalam aplikasi, jadi tidak ada yang perlu ditagih, dibatalkan, atau dikembalikan. Kalau suatu hari hal ini berubah, semua yang sudah kamu miliki tetap bisa dipakai dan halaman ini akan memberitahukannya lebih dulu."
+        "title": "Gratis dan PRO",
+        "content": "Calleo gratis diunduh dan tidak berisi iklan. Membuat set sendiri dan melatihnya di Kartu Flash, Cocokkan, Kuis, Menyimak, dan Menulis tetap gratis. Calleo PRO adalah langganan opsional, dibeli di aplikasi iOS melalui Apple, yang menambahkan fitur-fitur yang tercantum di bagian harga kami. Langganan ini diperpanjang otomatis di akhir setiap periode bulanan atau tahunan hingga kamu membatalkannya di pengaturan akun App Store, paling lambat 24 jam sebelum periode berakhir. Uji coba gratis, jika ditawarkan, menjadi langganan berbayar saat berakhir kecuali kamu membatalkannya sebelum itu. Apple menangani pembayaran, pembatalan, dan pengembalian dana berdasarkan ketentuannya sendiri. Set yang sudah kamu buat tetap milikmu, baik kamu punya PRO maupun tidak."
       },
       {
         "title": "Akun dan set kamu",

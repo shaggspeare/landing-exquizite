@@ -4,7 +4,7 @@
     "links": {
       "features": "Özellikler",
       "howItWorks": "Nasıl çalışır",
-      "pricing": "Ücretsiz",
+      "pricing": "Fiyatlandırma",
       "getApp": "Uygulamayı indir",
       "downloadApp": "Uygulamayı indir",
       "faq": "SSS"
@@ -14,8 +14,8 @@
     "badge": "Artık iOS ve Web'de mevcut",
     "titleLine1": "Gerçekten ihtiyaç duyduğunuz",
     "titleLine2": "kelimeleri öğrenin",
-    "subtitle": "Öğrenmek istediğiniz kelimeleri ekleyin; çeviriyi, okunuşu ve örnek cümleleri yapay zekâ tamamlasın. Sonra 6 oyun modunda, 40'tan fazla dilde pratik yapın.",
-    "freeNote": "Ücretsiz. Reklam yok. Abonelik yok.",
+    "subtitle": "Öğrenmek istediğiniz kelimeleri ekleyin; çeviriyi, okunuşu ve örnek cümleleri yapay zekâ tamamlasın. Sonra 7 oyun modunda, 40'tan fazla dilde pratik yapın.",
+    "freeNote": "Ücretsiz başlayın. Reklam yok.",
     "webAppButton": "Web Uygulamasını Dene",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
@@ -35,16 +35,26 @@
     "sectionTitle": "Calleo'da Yenilikler",
     "items": [
       {
+        "title": "Cümle Kur: cümleyi yeniden birleştir",
+        "tag": "PRO",
+        "description": "Gerçek cümleler için yeni bir pratik modu. Setindeki bir kelimeyi kullanan örnek bir cümlenin çevirisini görürsün, sonra cümleyi kelime bloklarından doğru sırayla yeniden kurarsın. Araya birkaç yanıltıcı kelime karıştırılmıştır, bu yüzden eleme yoluyla sonuca ulaşamazsın. Cümle Kur, tam turun son adımıdır ve Calleo PRO ile gelir."
+      },
+      {
+        "title": "Eğitmen: kelimelerini gerçek bir sohbette kullan",
+        "tag": "PRO · Beta",
+        "description": "Kafede sipariş vermek ya da otele giriş yapmak gibi bir sahne seç; Eğitmen, senin seviyende karşı tarafı oynasın. Yanıtlarını yaz ya da söyle ve setindeki kelimeleri kullanarak sahneyi tamamla. Hatalar sahne durdurulmadan nazikçe düzeltilir; sonunda hangi kelimeleri kullandığını, neye yeniden bakman gerektiğini ve setine ekleyebileceğin yeni kelimeleri görürsün. Eğitmen, iOS uygulamasında Beta aşamasındadır ve Calleo PRO ile gelir."
+      },
+      {
         "title": "Dinle. Yaz. İki yeni pratik yolu.",
         "description": "Kartlar, quizler ve eşleştirmenin ötesinde, Calleo artık seni gerçek konuşmaların yaptığı gibi test ediyor. Dinleme modu kelimeyi sesli olarak çalar ve sen onu tanımlarsın; bu, sadece gözlerini değil kulağını da eğitir. Yazma modu bunu tersine çevirir: çeviriyi görürsün ve kelimeyi hafızandan yazarsın, çoktan seçmeli tahmin yerine gerçek hatırlama becerisi kazandırır."
       },
       {
         "title": "Bir seti dakikalar içinde değil, saniyeler içinde oluştur",
-        "description": "Kelime listelerini yazmak sıkıcı kısım, o yüzden atla. Hızlı Oluştur ile “restoran” veya “seyahat” gibi bir konu yaz, bir menünün, tabelanın ya da sayfanın fotoğrafını tara veya bir makale, şarkı sözü ya da sohbet yapıştır; yapay zekâ kullanıma hazır bir kelime seti oluştursun. Zaten devam eden bir setin mi var? Tek dokunuşla ilgili daha fazla kelime üret, Calleo zaten sahip olduklarını otomatik olarak atlar."
+        "description": "Kelime listelerini yazmak sıkıcı kısım, o yüzden atla. Hızlı Oluştur ile “restoran” veya “seyahat” gibi bir konu yaz, bir menünün, tabelanın ya da sayfanın fotoğrafını tara veya bir makale, şarkı sözü ya da sohbet yapıştır; yapay zekâ kullanıma hazır bir kelime seti oluştursun. Zaten devam eden bir setin mi var? Tek dokunuşla ilgili daha fazla kelime üret, Calleo zaten sahip olduklarını otomatik olarak atlar. Konular ücretsiz; tarama, yapıştırma ve sete ekleme PRO ile gelir."
       },
       {
         "title": "Öğren: ilk kelimelerinden akıcılığa rehberli bir yol",
-        "description": "Sırada ne çalışacağından emin değil misin? Öğren, A1'den C2'ye tüm altı CEFR seviyesini kapsayan yapılandırılmış bir müfredattır — başlangıçta selamlaşmalar ve sayılar, ilerleyen aşamalarda iş, seyahat ve soyut konular. Her adım senin için özel oluşturulmuş odaklı bir settir. Bir tam tur bitir (altı pratik modunun hepsi art arda, kaçırdığın kelimeler bir sonrakinde geri gelir), sıradaki setinin kilidi açılsın."
+        "description": "Sırada ne çalışacağından emin değil misin? Öğren, A1'den C2'ye tüm altı CEFR seviyesini kapsayan yapılandırılmış bir müfredattır — başlangıçta selamlaşmalar ve sayılar, ilerleyen aşamalarda iş, seyahat ve soyut konular. Her adım senin için özel oluşturulmuş odaklı bir settir. Bir tam tur bitir (tüm pratik modları art arda, kaçırdığın kelimeler bir sonrakinde geri gelir), sıradaki setinin kilidi açılsın. Ücretsiz hesaplar günde iki Öğren seti alır; PRO ile sınır yok."
       }
     ],
     "quickGenerate": {
@@ -65,23 +75,25 @@
     "tiles": {
       "learnYourWay": {
         "title": "Kendi tarzınızda öğrenin",
-        "description": "Benzersiz öğrenme tarzınıza uygun 6 etkileşimli öğrenme modundan birini seçin.",
+        "description": "Benzersiz öğrenme tarzınıza uygun 7 etkileşimli öğrenme modundan birini seçin.",
         "modes": [
           "Bilgi Kartları",
           "Eşleştirme",
           "Quiz",
           "Boşluk Doldurma",
           "Dinleme",
-          "Yazma"
+          "Yazma",
+          "Cümle Kur"
         ],
-        "label": "6 mod",
+        "label": "7 mod",
         "hints": [
           "Görmek için çevirin",
           "Eşleri birleştirin",
           "Çoktan seçmeli",
           "Cümleyi tamamlayın",
           "Duyun ve seçin",
-          "Ezberden yazın"
+          "Ezberden yazın",
+          "Cümleyi oluşturun"
         ]
       },
       "aiPowered": {
@@ -129,7 +141,7 @@
       },
       {
         "title": "Oyun seçin",
-        "desc": "Öğrenmeyi eğlenceye dönüştüren 6 çekici oyun modundan birini seçin."
+        "desc": "Öğrenmeyi eğlenceye dönüştüren 7 çekici oyun modundan birini seçin."
       },
       {
         "title": "İlerlemeyi takip edin",
@@ -222,22 +234,82 @@
     "pauseLabel": "Otomatik geçişi duraklat"
   },
   "pricing": {
-    "sectionTitle": "Ücretsiz,",
-    "sectionSubtitle": "Reklam yok. Abonelik yok. Uygulama içi satın alma yok.",
-    "planName": "Her şey dahil",
-    "planDescription": "Aşağıdaki tüm özellikler herkese açık. Geçilecek ücretli bir plan yok.",
-    "features": [
-      "Sınırsız kelime seti",
-      "6 pratik modunun tamamı",
-      "Yapay zekâ ile çeviri, okunuş ve örnekler",
-      "A1'den C2'ye CEFR öğrenme yolu",
-      "Setleriniz için paylaşım kodları",
-      "iOS ve web arasında senkronizasyon"
-    ],
-    "ctaButton": "Başla",
     "sectionLabel": "Fiyatlandırma",
-    "sectionTitleAccent": "gerçekten.",
-    "planLabel": "Tek plan"
+    "sectionTitle": "Ücretsiz,",
+    "sectionTitleAccent": "ya da PRO.",
+    "sectionSubtitle": "Kendi setleriniz ve onlarla yaptığınız pratik ücretsiz ve reklamsız kalır. PRO gerçek cümleler ve doğal bir ses ekler, günlük sınırları kaldırır.",
+    "plans": [
+      {
+        "label": "Aylık",
+        "price": "$4.99",
+        "per": "/ ay"
+      },
+      {
+        "label": "Yıllık",
+        "price": "$29.99",
+        "per": "/ yıl",
+        "note": "%50 tasarruf"
+      }
+    ],
+    "trialNote": "Her plan 7 gün ücretsiz başlar. Deneme bitmeden iptal ederseniz hiçbir şey ödemezsiniz.",
+    "tableLabel": "Karşılaştırma",
+    "free": "Ücretsiz",
+    "included": "Dahil",
+    "notIncluded": "Dahil değil",
+    "beta": "Beta",
+    "rows": [
+      {
+        "title": "Set oluştur ve çalış",
+        "hint": "Bilgi Kartları, Eşleştirme, Quiz, Dinleme ve Yazma; yapay zekâ çevirileriyle",
+        "free": true,
+        "pro": true
+      },
+      {
+        "title": "Örnek cümleler",
+        "hint": "Setlerinizdeki her kelime için seviyenize göre yazılmış bir cümle",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Boşluk Doldurma ve Cümle Kur",
+        "hint": "Kelimelerinizi gerçek cümlelerde çalıştıran iki mod",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Eğitmen",
+        "beta": true,
+        "hint": "Setlerinizdeki kelimeler üzerine kurulu rol yapma sohbetleri",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Ses",
+        "hint": "Kelimeler ve cümleler, bir insanın söylediği gibi okunur",
+        "free": "Standart",
+        "pro": "Doğal"
+      },
+      {
+        "title": "Fotoğraftan veya metinden set",
+        "hint": "Bir menüyü ya da sayfayı tarayın, makale yapıştırın veya setlerinizden birini büyütün",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Öğren",
+        "hint": "Seviyenize uygun hazır setler, adım adım",
+        "free": "Günde 2",
+        "pro": "Sınırsız"
+      },
+      {
+        "title": "Seri Dondurucu",
+        "hint": "Bir gün kaçırın, serinizi koruyun",
+        "free": false,
+        "pro": "Haftada 2"
+      }
+    ],
+    "ctaButton": "PRO'yu 7 gün ücretsiz deneyin",
+    "fine": "PRO, iOS uygulamasında satılır ve dönem bitmeden en az 24 saat önce App Store ayarlarınızdan iptal edene kadar otomatik olarak yenilenir. Fiyatlar ABD doları cinsindendir ve ülkenize göre farklılık gösterebilir."
   },
   "faq": {
     "sectionTitle": "Sıkça sorulan sorular",
@@ -268,7 +340,11 @@
       },
       {
         "q": "Calleo hangi oyun modlarını sunuyor?",
-        "a": "Altı: Bilgi Kartları, Eşleştirme, Quiz, Boşluk Doldurma, Dinleme ve Yazma. Dinleme modu tanımanız için bir kelime çalar; Yazma modu kelimeyi hafızandan yazmanı ister."
+        "a": "Yedi. Bilgi Kartları, Eşleştirme, Quiz, Dinleme ve Yazma ücretsizdir; Boşluk Doldurma ve Cümle Kur PRO ile gelir. Dinleme modu tanımanız için bir kelime çalar, Yazma modu kelimeyi hafızanızdan yazmanızı ister, Cümle Kur ise bir cümleyi kelime bloklarından yeniden kurmanızı ister."
+      },
+      {
+        "q": "Calleo PRO nedir?",
+        "a": "iOS uygulamasında isteğe bağlı bir abonelik. Bilgi kartlarınıza örnek cümleler, Boşluk Doldurma ve Cümle Kur, Eğitmen (Beta), doğal bir ses, fotoğraftan veya yapıştırılan metinden setler, sınırsız Öğren setleri ve haftada iki Seri Dondurucu ekler. Fiyatı aylık $4.99 veya yıllık $29.99'dır ve 7 günlük ücretsiz denemeyle başlar."
       },
       {
         "q": "Wordwall'dan kelime listeleri içe aktarabilir miyim?",
@@ -276,7 +352,7 @@
       },
       {
         "q": "CEFR Öğrenme yolu nedir?",
-        "a": "Öğren, A1'den C2'ye tüm altı CEFR seviyesini kapsayan rehberli bir müfredattır. Bir sonraki odaklı seti açmak için altı pratik modunun hepsini içeren bir tam tur bitirin."
+        "a": "Öğren, A1'den C2'ye tüm altı CEFR seviyesini kapsayan rehberli bir müfredattır. Bir sonraki odaklı seti açmak için pratik modlarınızla bir tam tur bitirin. Ücretsiz hesaplar günde iki Öğren seti alır; PRO'da sınır yoktur."
       }
     ],
     "sectionLabel": "SSS"
@@ -287,7 +363,7 @@
     "webButton": "Web Uygulamasını Aç",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
-    "disclaimer": "Ücretsiz. Reklam yok. Abonelik yok."
+    "disclaimer": "Ücretsiz başlayın. Reklam yok."
   },
   "footer": {
     "brandName": "Calleo",
@@ -907,7 +983,7 @@
       "title": "Oyun Modları",
       "available": {
         "title": "Hangi oyun modları mevcut?",
-        "intro": "Calleo 6 etkileşimli öğrenme modu sunar:",
+        "intro": "Calleo 7 pratik modu sunar. Boşluk Doldurma ve Cümle Kur, Calleo PRO ile gelir:",
         "modes": [
           {
             "bold": "Bilgi Kartları",
@@ -932,6 +1008,10 @@
           {
             "bold": "Yazma",
             "text": "Çeviriyi görür ve kelimeyi akıldan yazarsınız"
+          },
+          {
+            "bold": "Cümle Kur",
+            "text": "Bir cümlenin çevirisini görür ve onu kelime bloklarından yeniden kurarsınız"
           }
         ]
       },
@@ -1280,7 +1360,7 @@
       "items": [
         {
           "q": "Calleo ücretsiz mi?",
-          "a": "Evet. Calleo tamamen ücretsizdir: reklam yok, abonelik yok, uygulama içi satın alma yok."
+          "a": "Evet, başlangıç için ücretsiz ve reklamsız. Kendi setlerinizi oluşturmak ve onlarla beş modda pratik yapmak ücretsizdir. Calleo PRO; örnek cümleler, Boşluk Doldurma ve Cümle Kur, Eğitmen, doğal bir ses, fotoğraf ve metinden setler, sınırsız Öğren ve Seri Dondurucular ekler. 7 günlük ücretsiz denemenin ardından aylık $4.99 veya yıllık $29.99 ödersiniz."
         },
         {
           "q": "Calleo hangi platformlarda mevcut?",
@@ -1295,8 +1375,8 @@
           "a": "Misafir Modu: Evet, ilk indirmeden sonra tamamen çevrimdışı. Hesapla: İlk senkronizasyon için internet gerektirir, ardından sınırlı çevrimdışı erişim (yalnızca önbelleklenmiş veriler). Hesap kullanıcıları için senkronizasyonlu tam çevrimdışı mod üzerinde çalışıyoruz!"
         },
         {
-          "q": "Calleo her zaman ücretsiz kalacak mı?",
-          "a": "Calleo ücretsizdir ve ücretli bir plan yoktur: reklam yok, abonelik yok, uygulama içi satın alma yok. Uygulamada ödeme arkasına kilitlenmiş hiçbir şey yok."
+          "q": "PRO olmadan setlerime ne olur?",
+          "a": "Sizin olmaya devam eder. Set oluşturmak ve çalışmak ücretsiz kalır; hiç abone olmasanız ya da PRO'nuz sona erse bile oluşturduğunuz hiçbir şey elinizden alınmaz."
         }
       ]
     },
@@ -1320,15 +1400,15 @@
   },
   "terms": {
     "title": "Hizmet Şartları",
-    "lastUpdated": "Son güncelleme: 18 Eylül 2026",
+    "lastUpdated": "Son güncelleme: 26 Ekim 2026",
     "sections": [
       {
         "title": "Bu şartlar neyi kapsar",
         "content": "Calleo, bağımsız bir geliştirici tarafından yapılan bir kelime öğrenme uygulamasıdır. Bu şartlar iOS uygulaması, app.calleo.xyz adresindeki web uygulaması ve bu web sitesi için geçerlidir. Calleo'yu kullanarak şartları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın."
       },
       {
-        "title": "Calleo ücretsizdir",
-        "content": "Calleo'yu kullanmak hiçbir şeye mal olmaz. Reklam, abonelik ya da uygulama içi satın alma yok; dolayısıyla faturalandırılacak, iptal edilecek veya iade edilecek bir şey de yok. Bu bir gün değişirse, elinizdeki her şey kullanılabilir kalır ve bu sayfa önce haber verir."
+        "title": "Ücretsiz ve PRO",
+        "content": "Calleo'yu indirmek ücretsizdir ve uygulamada reklam yoktur. Kendi setlerinizi oluşturmak ve onlarla Bilgi Kartları, Eşleştirme, Quiz, Dinleme ve Yazma modlarında pratik yapmak ücretsiz kalır. Calleo PRO, iOS uygulamasında Apple üzerinden satın alınan ve fiyatlandırma bölümümüzde listelenen özellikleri ekleyen isteğe bağlı bir aboneliktir. Dönem bitmeden en az 24 saat önce App Store hesap ayarlarınızdan iptal edene kadar her aylık veya yıllık dönemin sonunda otomatik olarak yenilenir. Sunulduğu durumlarda ücretsiz deneme, siz daha önce iptal etmedikçe sona erdiğinde ücretli bir aboneliğe dönüşür. Ödemeler, iptaller ve iadeler Apple tarafından kendi şartlarına göre yürütülür. Oluşturduğunuz setler, PRO'nuz olsun ya da olmasın sizin kalır."
       },
       {
         "title": "Hesabınız ve setleriniz",

@@ -4,7 +4,7 @@
     "links": {
       "features": "Funkcje",
       "howItWorks": "Jak to działa",
-      "pricing": "Bezpłatnie",
+      "pricing": "Cennik",
       "getApp": "Pobierz aplikację",
       "downloadApp": "Pobierz aplikację",
       "faq": "FAQ"
@@ -14,8 +14,8 @@
     "badge": "Juz dostepne na iOS i w sieci",
     "titleLine1": "Ucz się słów,",
     "titleLine2": "których naprawdę potrzebujesz",
-    "subtitle": "Dodaj słowa, których chcesz się nauczyć – AI uzupełni tłumaczenie, transkrypcję i przykładowe zdania. Potem ćwicz je w 6 trybach gry, w ponad 40 językach.",
-    "freeNote": "Bezpłatnie. Bez reklam. Bez subskrypcji.",
+    "subtitle": "Dodaj słowa, których chcesz się nauczyć – AI uzupełni tłumaczenie, transkrypcję i przykładowe zdania. Potem ćwicz je w 7 trybach gry, w ponad 40 językach.",
+    "freeNote": "Zacznij za darmo. Bez reklam.",
     "webAppButton": "Wypróbuj aplikacje webowa",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
@@ -35,16 +35,26 @@
     "sectionTitle": "Nowości w Calleo",
     "items": [
       {
+        "title": "Układanka: złóż zdanie w całość",
+        "tag": "PRO",
+        "description": "Nowy tryb ćwiczeń na prawdziwych zdaniach. Widzisz tłumaczenie przykładowego zdania ze słowem z Twojego zestawu i układasz je z klocków ze słowami we właściwej kolejności. Wśród klocków jest kilka słów-pułapek, więc metodą eliminacji nie dojdziesz do celu. Układanka to ostatni etap pełnej rundy i jest dostępna w Calleo PRO."
+      },
+      {
+        "title": "Tutor: użyj swoich słów w prawdziwej rozmowie",
+        "tag": "PRO · Beta",
+        "description": "Wybierz scenę, np. zamawianie w kawiarni albo zameldowanie w hotelu, a Tutor odegra drugą rolę, na Twoim poziomie. Odpowiadaj na piśmie lub na głos i przejdź przez scenę, używając słów ze swojego zestawu. Błędy są łagodnie poprawiane bez przerywania sceny, a na końcu zobaczysz, których słów udało Ci się użyć, co warto powtórzyć i jakie nowe słowa możesz dodać do zestawu. Tutor działa w wersji Beta w aplikacji na iOS i jest dostępny w Calleo PRO."
+      },
+      {
         "title": "Słuchaj. Pisz. Dwa nowe sposoby ćwiczenia.",
         "description": "Oprócz fiszek, quizów i dopasowywania, Calleo teraz sprawdza cię tak, jak robi to prawdziwa rozmowa. Tryb Słuchanie odtwarza słowo na głos, a ty je rozpoznajesz — trenując słuch, a nie tylko wzrok. Tryb Pisanie odwraca sytuację: widzisz tłumaczenie i wpisujesz słowo z pamięci, budując prawdziwe zapamiętywanie zamiast zgadywania z wielu opcji."
       },
       {
         "title": "Twórz zestaw w sekundy, nie minuty",
-        "description": "Wpisywanie list słów to nudna część, więc ją pomiń. Dzięki Szybkiemu generowaniu wpisz temat, np. „restauracja” lub „podróże”, zeskanuj zdjęcie menu, szyldu lub strony albo wklej artykuł, tekst piosenki czy czat, a AI zbuduje gotowy zestaw słówek. Masz już zestaw? Wygeneruj więcej powiązanych słów jednym dotknięciem, a Calleo automatycznie pominie to, co już masz."
+        "description": "Wpisywanie list słów to nudna część, więc ją pomiń. Dzięki Szybkiemu generowaniu wpisz temat, np. „restauracja” lub „podróże”, zeskanuj zdjęcie menu, szyldu lub strony albo wklej artykuł, tekst piosenki czy czat, a AI zbuduje gotowy zestaw słówek. Masz już zestaw? Wygeneruj więcej powiązanych słów jednym dotknięciem, a Calleo automatycznie pominie to, co już masz. Tematy są bezpłatne, a skanowanie, wklejanie i dodawanie do zestawu są dostępne w PRO."
       },
       {
         "title": "Nauka: prowadzona ścieżka od pierwszych słów do biegłości",
-        "description": "Nie wiesz, czego uczyć się dalej? Nauka to uporządkowany program obejmujący wszystkie sześć poziomów CEFR, od A1 do C2 — od powitań i liczb aż po pracę, podróże i tematy abstrakcyjne. Każdy krok to skupiony zestaw wygenerowany specjalnie dla Ciebie. Ukończ pełną rundę (wszystkie sześć trybów ćwiczeń po kolei, a słowa z błędami wracają w następnym trybie), a odblokujesz kolejny zestaw."
+        "description": "Nie wiesz, czego uczyć się dalej? Nauka to uporządkowany program obejmujący wszystkie sześć poziomów CEFR, od A1 do C2 — od powitań i liczb aż po pracę, podróże i tematy abstrakcyjne. Każdy krok to skupiony zestaw wygenerowany specjalnie dla Ciebie. Ukończ pełną rundę (wszystkie tryby ćwiczeń po kolei, a słowa z błędami wracają w następnym trybie), a odblokujesz kolejny zestaw. Darmowe konta mają dwa zestawy z Nauki dziennie, a z PRO nie ma limitu."
       }
     ],
     "quickGenerate": {
@@ -65,23 +75,25 @@
     "tiles": {
       "learnYourWay": {
         "title": "Ucz się po swojemu",
-        "description": "Wybierz spośród 6 interaktywnych trybów nauki dopasowanych do Twojego stylu uczenia się.",
+        "description": "Wybierz spośród 7 interaktywnych trybów nauki dopasowanych do Twojego stylu uczenia się.",
         "modes": [
           "Fiszki",
           "Dopasowywanie",
           "Quiz",
           "Uzupełnianie luk",
           "Słuchanie",
-          "Pisanie"
+          "Pisanie",
+          "Układanka"
         ],
-        "label": "6 trybów",
+        "label": "7 trybów",
         "hints": [
           "Odwróć, by zobaczyć",
           "Połącz pary",
           "Wielokrotny wybór",
           "Uzupełnij zdanie",
           "Posłuchaj i wybierz",
-          "Wpisz z pamięci"
+          "Wpisz z pamięci",
+          "Ułóż zdanie"
         ]
       },
       "aiPowered": {
@@ -129,7 +141,7 @@
       },
       {
         "title": "Wybierz grę",
-        "desc": "Wybierz sposród 6 wciagajacych trybów gry, które sprawia, ze nauka staje sie zabawa."
+        "desc": "Wybierz spośród 7 wciągających trybów gry, które sprawiają, że nauka staje się zabawą."
       },
       {
         "title": "Śledź postępy",
@@ -222,22 +234,82 @@
     "pauseLabel": "Wstrzymaj automatyczne przewijanie"
   },
   "pricing": {
-    "sectionTitle": "Naprawdę",
-    "sectionSubtitle": "Bez reklam. Bez subskrypcji. Bez zakupów w aplikacji.",
-    "planName": "Wszystko jest w środku",
-    "planDescription": "Każda funkcja poniżej jest dostępna dla wszystkich. Nie ma płatnego planu, na który można przejść.",
-    "features": [
-      "Nieograniczona liczba zestawów słów",
-      "Wszystkie 6 trybów ćwiczeń",
-      "Tłumaczenia, transkrypcje i przykłady od AI",
-      "Ścieżka CEFR, od A1 do C2",
-      "Kody do udostępniania zestawów",
-      "Synchronizacja między iOS i siecią"
-    ],
-    "ctaButton": "Zacznij",
     "sectionLabel": "Cennik",
-    "sectionTitleAccent": "bezpłatnie.",
-    "planLabel": "Jeden plan"
+    "sectionTitle": "Za darmo,",
+    "sectionTitleAccent": "albo PRO.",
+    "sectionSubtitle": "Twoje własne zestawy i ćwiczenia z nimi pozostają darmowe i bez reklam. PRO daje prawdziwe zdania, naturalny głos i znosi dzienne limity.",
+    "plans": [
+      {
+        "label": "Miesięczny",
+        "price": "$4.99",
+        "per": "/ mies."
+      },
+      {
+        "label": "Roczny",
+        "price": "$29.99",
+        "per": "/ rok",
+        "note": "Oszczędź 50%"
+      }
+    ],
+    "trialNote": "Każdy plan zaczyna się od 7 dni za darmo. Anuluj przed końcem okresu próbnego, a nic nie zapłacisz.",
+    "tableLabel": "Porównanie",
+    "free": "Darmowy",
+    "included": "Dostępne",
+    "notIncluded": "Niedostępne",
+    "beta": "Beta",
+    "rows": [
+      {
+        "title": "Tworzenie i ćwiczenie zestawów",
+        "hint": "Fiszki, Dopasowywanie, Quiz, Słuchanie i Pisanie, z tłumaczeniami AI",
+        "free": true,
+        "pro": true
+      },
+      {
+        "title": "Przykładowe zdania",
+        "hint": "Zdanie do każdego słowa z Twoich zestawów, napisane na Twoim poziomie",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Uzupełnianie luk i Układanka",
+        "hint": "Dwa tryby, w których ćwiczysz słowa w prawdziwych zdaniach",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Tutor",
+        "beta": true,
+        "hint": "Rozmowy z odgrywaniem ról zbudowane wokół słów z Twoich zestawów",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Głos",
+        "hint": "Słowa i zdania czytane tak, jak mówi je człowiek",
+        "free": "Zwykły",
+        "pro": "Naturalny"
+      },
+      {
+        "title": "Zestawy ze zdjęcia lub tekstu",
+        "hint": "Zeskanuj menu lub stronę, wklej artykuł albo rozbuduj swój zestaw",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Nauka",
+        "hint": "Gotowe zestawy na Twoim poziomie, krok po kroku",
+        "free": "2 dziennie",
+        "pro": "Bez limitu"
+      },
+      {
+        "title": "Zamrożenie serii",
+        "hint": "Opuść dzień i zachowaj serię",
+        "free": false,
+        "pro": "2 tygodniowo"
+      }
+    ],
+    "ctaButton": "Wypróbuj PRO za darmo przez 7 dni",
+    "fine": "PRO można kupić w aplikacji na iOS. Subskrypcja odnawia się automatycznie, dopóki nie anulujesz jej w ustawieniach App Store, co najmniej 24 godziny przed końcem okresu. Ceny podano w dolarach amerykańskich i w Twoim kraju mogą się różnić."
   },
   "faq": {
     "sectionTitle": "Często zadawane pytania",
@@ -268,7 +340,11 @@
       },
       {
         "q": "Jakie tryby gry oferuje Calleo?",
-        "a": "Sześć: Fiszki, Dopasowywanie, Quiz, Uzupełnianie luk, Słuchanie i Pisanie. Tryb Słuchanie odtwarza słowo, które musisz rozpoznać; tryb Pisanie wymaga wpisania słowa z pamięci."
+        "a": "Siedem. Fiszki, Dopasowywanie, Quiz, Słuchanie i Pisanie są bezpłatne; Uzupełnianie luk i Układanka są dostępne w PRO. Tryb Słuchanie odtwarza słowo, które musisz rozpoznać, tryb Pisanie wymaga wpisania słowa z pamięci, a w Układance składasz zdanie z klocków ze słowami."
+      },
+      {
+        "q": "Czym jest Calleo PRO?",
+        "a": "To opcjonalna subskrypcja w aplikacji na iOS. Dodaje przykładowe zdania na Twoich fiszkach, Uzupełnianie luk i Układankę, Tutora (Beta), naturalny głos, zestawy ze zdjęcia lub wklejonego tekstu, nieograniczoną liczbę zestawów z Nauki i dwa zamrożenia serii tygodniowo. Kosztuje $4.99 miesięcznie lub $29.99 rocznie i zaczyna się od 7-dniowego darmowego okresu próbnego."
       },
       {
         "q": "Czy mogę importować listy słów z Wordwall?",
@@ -276,7 +352,7 @@
       },
       {
         "q": "Czym jest ścieżka nauki CEFR?",
-        "a": "Nauka to prowadzony program obejmujący wszystkie sześć poziomów CEFR, od A1 do C2. Ukończ pełną rundę wszystkich sześciu trybów ćwiczeń, aby odblokować kolejny zestaw."
+        "a": "Nauka to prowadzony program obejmujący wszystkie sześć poziomów CEFR, od A1 do C2. Ukończ pełną rundę trybów ćwiczeń, aby odblokować kolejny zestaw. Darmowe konta mają dwa zestawy z Nauki dziennie; w PRO nie ma limitu."
       }
     ],
     "sectionLabel": "FAQ"
@@ -287,7 +363,7 @@
     "webButton": "Uruchom aplikacje webowa",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
-    "disclaimer": "Bezpłatnie. Bez reklam. Bez subskrypcji."
+    "disclaimer": "Zacznij za darmo. Bez reklam."
   },
   "footer": {
     "brandName": "Calleo",
@@ -907,7 +983,7 @@
       "title": "Tryby gry",
       "available": {
         "title": "Jakie tryby gry sa dostepne?",
-        "intro": "Calleo oferuje 6 interaktywnych trybów nauki:",
+        "intro": "Calleo oferuje 7 trybów ćwiczeń. Uzupełnianie luk i Układanka są dostępne w Calleo PRO:",
         "modes": [
           {
             "bold": "Fiszki",
@@ -932,6 +1008,10 @@
           {
             "bold": "Pisanie",
             "text": "Widzisz tłumaczenie i wpisujesz słowo z pamięci"
+          },
+          {
+            "bold": "Układanka",
+            "text": "Widzisz tłumaczenie zdania i składasz je z klocków ze słowami"
           }
         ]
       },
@@ -1280,7 +1360,7 @@
       "items": [
         {
           "q": "Czy Calleo jest darmowy?",
-          "a": "Tak. Calleo jest całkowicie bezpłatne: bez reklam, bez subskrypcji, bez zakupów w aplikacji."
+          "a": "Na start tak – i bez reklam. Tworzenie własnych zestawów i ćwiczenie ich w pięciu trybach jest bezpłatne. Calleo PRO dodaje przykładowe zdania, Uzupełnianie luk i Układankę, Tutora, naturalny głos, zestawy ze zdjęć i tekstu, nieograniczoną Naukę oraz zamrożenia serii – za $4.99 miesięcznie lub $29.99 rocznie, po 7-dniowym darmowym okresie próbnym."
         },
         {
           "q": "Na jakich platformach dostepny jest Calleo?",
@@ -1295,8 +1375,8 @@
           "a": "Tryb goscia: Tak, w pelni offline po poczatkowym pobraniu. Z kontem: Wymaga internetu do poczatkowej synchronizacji, potem ograniczony dostep offline (tylko dane z pamieci podrecznej). Pracujemy nad pelnym trybem offline z synchronizacja dla uzytkowników z kontem!"
         },
         {
-          "q": "Czy Calleo zawsze bedzie darmowy?",
-          "a": "Calleo jest bezpłatne i nie ma żadnego planu płatnego: bez reklam, bez subskrypcji, bez zakupów w aplikacji. Nic w aplikacji nie jest zablokowane za opłatą."
+          "q": "Co się stanie z moimi zestawami bez PRO?",
+          "a": "Nadal należą do Ciebie. Tworzenie i ćwiczenie zestawów pozostaje bezpłatne i nie stracisz niczego, co już masz, jeśli nigdy nie wykupisz subskrypcji albo Twoje PRO się skończy."
         }
       ]
     },
@@ -1320,15 +1400,15 @@
   },
   "terms": {
     "title": "Regulamin",
-    "lastUpdated": "Ostatnia aktualizacja: 18 września 2026",
+    "lastUpdated": "Ostatnia aktualizacja: 26 października 2026",
     "sections": [
       {
         "title": "Czego dotyczy ten regulamin",
         "content": "Calleo to aplikacja do nauki słówek, stworzona przez niezależnego twórcę. Ten regulamin obejmuje aplikację na iOS, aplikację internetową na app.calleo.xyz oraz tę stronę. Korzystając z Calleo, akceptujesz go. Jeśli się nie zgadzasz, nie korzystaj z aplikacji."
       },
       {
-        "title": "Calleo jest bezpłatne",
-        "content": "Korzystanie z Calleo nic nie kosztuje. Nie ma reklam, subskrypcji ani zakupów w aplikacji, więc nie ma czego rozliczać, anulować ani zwracać. Jeśli to się kiedyś zmieni, wszystko, co już masz, pozostanie dostępne, a ta strona poinformuje o tym pierwsza."
+        "title": "Wersja bezpłatna i PRO",
+        "content": "Calleo można pobrać za darmo i nie ma w nim reklam. Tworzenie własnych zestawów i ćwiczenie ich w trybach Fiszki, Dopasowywanie, Quiz, Słuchanie i Pisanie pozostaje bezpłatne. Calleo PRO to opcjonalna subskrypcja kupowana w aplikacji na iOS za pośrednictwem Apple, która dodaje funkcje wymienione w naszej sekcji cennika. Odnawia się automatycznie na koniec każdego okresu miesięcznego lub rocznego, dopóki nie anulujesz jej w ustawieniach konta App Store, co najmniej 24 godziny przed końcem okresu. Darmowy okres próbny, jeśli jest oferowany, po zakończeniu zamienia się w płatną subskrypcję, chyba że wcześniej go anulujesz. Płatności, anulowania i zwroty obsługuje Apple na własnych warunkach. Utworzone przez Ciebie zestawy pozostają Twoje niezależnie od tego, czy masz PRO."
       },
       {
         "title": "Twoje konto i Twoje zestawy",

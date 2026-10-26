@@ -114,7 +114,7 @@ async function main() {
       appJsonLd.inLanguage = lang;
       html = html.replace(
         /(<script type="application\/ld\+json" id="app-jsonld">)[\s\S]*?(<\/script>)/,
-        `$1${JSON.stringify(appJsonLd)}$2`
+        (_, open, close) => open + JSON.stringify(appJsonLd) + close
       );
 
       if (page === 'home') {
@@ -129,7 +129,7 @@ async function main() {
         });
         html = html.replace(
           /(<script type="application\/ld\+json" id="faq-jsonld">)[\s\S]*?(<\/script>)/,
-          `$1${faqJsonLd}$2`
+          (_, open, close) => open + faqJsonLd + close
         );
       }
 

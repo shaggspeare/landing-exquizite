@@ -18,6 +18,7 @@ const ICONS = {
   blank: <><rect x="3.5" y="3.5" width="17" height="17" rx="4" /><path d="m9 15 1-3 5-5 2 2-5 5-3 1Z" /></>,
   headphones: <><path d="M4 15v-3a8 8 0 0 1 16 0v3" /><rect x="3" y="14" width="4.5" height="6.5" rx="1.6" /><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.6" /></>,
   pen: <><path d="M15.5 4.5 19.5 8.5 9 19H5v-4L15.5 4.5Z" /><path d="m13.5 6.5 4 4" /></>,
+  bricks: <><rect x="3" y="5" width="8" height="6" rx="1.6" /><rect x="13" y="5" width="8" height="6" rx="1.6" /><rect x="8" y="13" width="8" height="6" rx="1.6" /></>,
   sparkle: <path d="M12 2.5 14 9l6.5 2-6.5 2-2 6.5-2-6.5-6.5-2L10 9l2-6.5Z" />,
   copy: <><rect x="8" y="8" width="12" height="12" rx="2.5" /><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></>,
   bolt: <path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12l1-8Z" />,
@@ -54,14 +55,15 @@ export const SectionHead: React.FC<{ n: number; label: string; title: string; le
 
 export const ICON_SRC = '/images/calleo-icon.webp';
 
-/** The six practice modes, in app order: icon and disc colours. */
-const MODES: { icon: IconName; bg: string; fg?: string }[] = [
+/** The seven practice modes, in app order: icon, disc colours, and whether it needs PRO. */
+export const MODES: { icon: IconName; bg: string; fg?: string; pro?: boolean }[] = [
   { icon: 'layers', bg: '#FF4A1A' },
   { icon: 'swap', bg: '#E04CF2' },
   { icon: 'help', bg: '#13A355' },
-  { icon: 'blank', bg: '#2D49E8', fg: '#FBFAF7' },
+  { icon: 'blank', bg: '#2D49E8', fg: '#FBFAF7', pro: true },
   { icon: 'headphones', bg: '#C8EC2C' },
   { icon: 'pen', bg: '#FF5C5C' },
+  { icon: 'bricks', bg: '#FFC21A', pro: true },
 ];
 
 export const ModeDisc: React.FC<{ k: number }> = ({ k }) => (

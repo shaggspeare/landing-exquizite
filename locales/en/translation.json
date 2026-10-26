@@ -4,7 +4,7 @@
     "links": {
       "features": "Features",
       "howItWorks": "How it works",
-      "pricing": "Free",
+      "pricing": "Pricing",
       "getApp": "Get the app",
       "downloadApp": "Download the app",
       "faq": "FAQ"
@@ -14,8 +14,8 @@
     "badge": "Now available on iOS and Web",
     "titleLine1": "Learn the words",
     "titleLine2": "you actually need",
-    "subtitle": "Add the words you want to learn — AI fills in the translations, transcriptions and example sentences. Practice them in 6 game modes, across 40+ languages.",
-    "freeNote": "Free. No ads. No subscriptions.",
+    "subtitle": "Add the words you want to learn — AI fills in the translations, transcriptions and example sentences. Practice them in 7 game modes, across 40+ languages.",
+    "freeNote": "Free to start. No ads.",
     "webAppButton": "Try Web App",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
@@ -35,16 +35,26 @@
     "sectionTitle": "New in Calleo",
     "items": [
       {
+        "title": "Build: put the sentence back together",
+        "tag": "PRO",
+        "description": "A new practice mode for real sentences. You see the translation of an example sentence that uses a word from your set, then rebuild it from word bricks, in the right order. A few decoy words are mixed in, so you can't get there by elimination. Build is the last step of a Full run and comes with Calleo PRO."
+      },
+      {
+        "title": "Tutor: use your words in a real conversation",
+        "tag": "PRO · Beta",
+        "description": "Pick a scene, like ordering in a café or checking into a hotel, and your Tutor plays the other part, at your level. Type or say your replies and get through the scene using the words from your set. Mistakes are fixed gently without stopping the scene, and at the end you see which words you used, what to look at again, and new words to add to your set. The Tutor is in Beta in the iOS app and comes with Calleo PRO."
+      },
+      {
         "title": "Listen. Write. Two new ways to practice.",
         "description": "Beyond flashcards, quizzes, and matching, Calleo now tests you the way real conversations do. Listening mode plays the word aloud and you identify it, training your ear, not just your eyes. Writing mode flips it around: you see the translation and type the word from memory, building real recall instead of multiple-choice guessing."
       },
       {
         "title": "Build a set in seconds, not minutes",
-        "description": "Typing out word lists is the boring part, so skip it. With Quick Generate, type a topic like “restaurant” or “travel”, scan a photo of a menu, sign or page, or paste in an article, lyrics or a chat, and AI builds a ready-to-use vocabulary set. Already have a set going? Generate more related words with one tap, and Calleo automatically skips anything you already have."
+        "description": "Typing out word lists is the boring part, so skip it. With Quick Generate, type a topic like “restaurant” or “travel”, scan a photo of a menu, sign or page, or paste in an article, lyrics or a chat, and AI builds a ready-to-use vocabulary set. Already have a set going? Generate more related words with one tap, and Calleo automatically skips anything you already have. Topics are free; scanning, pasting and adding to a set come with PRO."
       },
       {
         "title": "Learn: a guided path from your first words to fluency",
-        "description": "Not sure what to study next? Learn is a structured curriculum spanning all six CEFR levels, A1 through C2, starting with greetings and numbers and building up to work, travel, and abstract topics. Each step is a focused set generated just for you. Finish a Full run (all six practice modes back to back, with missed words coming back in the next one) and your next set unlocks."
+        "description": "Not sure what to study next? Learn is a structured curriculum spanning all six CEFR levels, A1 through C2, starting with greetings and numbers and building up to work, travel, and abstract topics. Each step is a focused set generated just for you. Finish a Full run (every practice mode back to back, with missed words coming back in the next one) and your next set unlocks. Free accounts get two Learn sets a day; with PRO there is no limit."
       }
     ],
     "quickGenerate": {
@@ -65,23 +75,25 @@
     "tiles": {
       "learnYourWay": {
         "title": "Learn your way",
-        "description": "Choose from 6 interactive learning modes that match your unique learning style.",
+        "description": "Choose from 7 interactive learning modes that match your unique learning style.",
         "modes": [
           "Flashcards",
           "Match",
           "Quiz",
           "Fill in the Blank",
           "Listening",
-          "Writing"
+          "Writing",
+          "Build"
         ],
-        "label": "6 modes",
+        "label": "7 modes",
         "hints": [
           "Flip to reveal",
           "Connect the pairs",
           "Multiple choice",
           "Complete the sentence",
           "Hear it, pick it",
-          "Type it from memory"
+          "Type it from memory",
+          "Put the sentence together"
         ]
       },
       "aiPowered": {
@@ -129,7 +141,7 @@
       },
       {
         "title": "Choose a game",
-        "desc": "Pick from 6 engaging game modes that make learning feel like play."
+        "desc": "Pick from 7 engaging game modes that make learning feel like play."
       },
       {
         "title": "Track progress",
@@ -222,22 +234,82 @@
     "pauseLabel": "Pause automatic rotation"
   },
   "pricing": {
-    "sectionTitle": "Free,",
-    "sectionSubtitle": "No ads. No subscriptions. No in-app purchases.",
-    "planName": "Everything is included",
-    "planDescription": "Every feature below is open to everyone. There is no paid tier to upgrade to.",
-    "features": [
-      "Unlimited word sets",
-      "All 6 practice modes",
-      "AI translations, transcriptions and examples",
-      "The CEFR Learn path, A1 to C2",
-      "Share codes for your sets",
-      "Sync between iOS and web"
-    ],
-    "ctaButton": "Get started",
     "sectionLabel": "Pricing",
-    "sectionTitleAccent": "really.",
-    "planLabel": "One plan"
+    "sectionTitle": "Free,",
+    "sectionTitleAccent": "or PRO.",
+    "sectionSubtitle": "Your own sets and their practice stay free, with no ads. PRO adds real sentences, a natural voice and no daily limits.",
+    "plans": [
+      {
+        "label": "Monthly",
+        "price": "$4.99",
+        "per": "/ month"
+      },
+      {
+        "label": "Yearly",
+        "price": "$29.99",
+        "per": "/ year",
+        "note": "Save 50%"
+      }
+    ],
+    "trialNote": "Every plan starts with 7 days free. Cancel before the trial ends and you pay nothing.",
+    "tableLabel": "Compare",
+    "free": "Free",
+    "included": "Included",
+    "notIncluded": "Not included",
+    "beta": "Beta",
+    "rows": [
+      {
+        "title": "Make and practise sets",
+        "hint": "Flashcards, Match, Quiz, Listening and Writing, with AI translations",
+        "free": true,
+        "pro": true
+      },
+      {
+        "title": "Example sentences",
+        "hint": "A sentence for every word in your sets, written at your level",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Fill in the Blank and Build",
+        "hint": "Two modes that practise your words in real sentences",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Tutor",
+        "beta": true,
+        "hint": "Role-play conversations built around the words in your sets",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Voice",
+        "hint": "Words and sentences read the way a person says them",
+        "free": "Standard",
+        "pro": "Natural"
+      },
+      {
+        "title": "Sets from a photo or text",
+        "hint": "Scan a menu or a page, paste an article, or grow one of your sets",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Learn",
+        "hint": "Ready-made sets for your level, one step at a time",
+        "free": "2 a day",
+        "pro": "Unlimited"
+      },
+      {
+        "title": "Streak Freeze",
+        "hint": "Miss a day and keep your streak",
+        "free": false,
+        "pro": "2 a week"
+      }
+    ],
+    "ctaButton": "Try PRO free for 7 days",
+    "fine": "PRO is sold in the iOS app and renews automatically until you cancel in your App Store settings, at least 24 hours before the period ends. Prices are in US dollars and may differ in your country."
   },
   "faq": {
     "sectionTitle": "Frequently asked questions",
@@ -268,7 +340,11 @@
       },
       {
         "q": "What game modes does Calleo offer?",
-        "a": "Six: Flashcards, Match, Quiz, Fill in the Blank, Listening, and Writing. Listening plays a word aloud for you to identify; Writing has you type the word from memory."
+        "a": "Seven. Flashcards, Match, Quiz, Listening and Writing are free; Fill in the Blank and Build come with PRO. Listening plays a word aloud for you to identify, Writing has you type the word from memory, and Build has you put a sentence back together from word bricks."
+      },
+      {
+        "q": "What is Calleo PRO?",
+        "a": "An optional subscription in the iOS app. It adds example sentences on your flashcards, Fill in the Blank and Build, the Tutor (Beta), a natural voice, sets from a photo or pasted text, unlimited Learn sets and two Streak Freezes a week. It costs $4.99 a month or $29.99 a year, and starts with a 7-day free trial."
       },
       {
         "q": "Can I import word lists from Wordwall?",
@@ -276,7 +352,7 @@
       },
       {
         "q": "What is the CEFR Learn path?",
-        "a": "Learn is a guided curriculum spanning all six CEFR levels, A1 through C2. Finish a Full run of all six practice modes to unlock the next focused set."
+        "a": "Learn is a guided curriculum spanning all six CEFR levels, A1 through C2. Finish a Full run of your practice modes to unlock the next focused set. Free accounts get two Learn sets a day; PRO has no limit."
       }
     ],
     "sectionLabel": "FAQ"
@@ -287,7 +363,7 @@
     "webButton": "Launch Web App",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
-    "disclaimer": "Free. No ads. No subscriptions."
+    "disclaimer": "Free to start. No ads."
   },
   "footer": {
     "brandName": "Calleo",
@@ -907,7 +983,7 @@
       "title": "Game Modes",
       "available": {
         "title": "What game modes are available?",
-        "intro": "Calleo offers 6 interactive learning modes:",
+        "intro": "Calleo offers 7 practice modes. Fill in the Blank and Build come with Calleo PRO:",
         "modes": [
           {
             "bold": "Flashcards",
@@ -932,6 +1008,10 @@
           {
             "bold": "Writing",
             "text": "See the translation and type the word from memory"
+          },
+          {
+            "bold": "Build",
+            "text": "See a sentence's translation and put it back together from word bricks"
           }
         ]
       },
@@ -1280,7 +1360,7 @@
       "items": [
         {
           "q": "Is Calleo free?",
-          "a": "Yes. Calleo is completely free: no ads, no subscriptions, no in-app purchases."
+          "a": "Yes, to start, and with no ads. Making your own sets and practising them in five modes is free. Calleo PRO adds example sentences, Fill in the Blank and Build, the Tutor, a natural voice, sets from photos and text, unlimited Learn and Streak Freezes, for $4.99 a month or $29.99 a year after a 7-day free trial."
         },
         {
           "q": "What platforms is Calleo available on?",
@@ -1295,8 +1375,8 @@
           "a": "Guest Mode: Yes, fully offline after initial download. With Account: Requires internet for initial sync, then limited offline access (cached data only). We're working on full offline mode with sync for account users!"
         },
         {
-          "q": "Will Calleo always be free?",
-          "a": "Calleo is free and there is no paid tier: no ads, no subscriptions and no in-app purchases. Nothing in the app is locked behind a payment."
+          "q": "What happens to my sets without PRO?",
+          "a": "They stay yours. Making and practising sets stays free, and nothing you have made is taken away if you never subscribe or your PRO ends."
         }
       ]
     },
@@ -1320,15 +1400,15 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: September 18, 2026",
+    "lastUpdated": "Last updated: October 26, 2026",
     "sections": [
       {
         "title": "What these terms cover",
         "content": "Calleo is a vocabulary learning app made by an independent developer. These terms apply to the iOS app, the web app at app.calleo.xyz and this website. By using Calleo you agree to them. If you do not agree, please do not use the app."
       },
       {
-        "title": "Calleo is free",
-        "content": "Calleo costs nothing to use. There are no ads, no subscriptions and no in-app purchases, so there is nothing to bill, cancel or refund. If that ever changes, anything you already have stays available to you and this page will say so first."
+        "title": "Free and PRO",
+        "content": "Calleo is free to download and has no ads. Making your own sets and practising them in Flashcards, Match, Quiz, Listening and Writing stays free. Calleo PRO is an optional subscription, bought in the iOS app through Apple, that adds the features listed on our pricing section. It renews automatically at the end of each monthly or yearly period until you cancel it in your App Store account settings, at least 24 hours before the period ends. A free trial, where offered, becomes a paid subscription when it ends unless you cancel before then. Apple handles payments, cancellations and refunds under its own terms. The sets you have made stay yours whether or not you have PRO."
       },
       {
         "title": "Your account and your sets",

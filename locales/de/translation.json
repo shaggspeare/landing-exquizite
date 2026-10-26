@@ -4,7 +4,7 @@
     "links": {
       "features": "Funktionen",
       "howItWorks": "So funktioniert's",
-      "pricing": "Kostenlos",
+      "pricing": "Preise",
       "getApp": "App holen",
       "downloadApp": "App herunterladen",
       "faq": "FAQ"
@@ -14,8 +14,8 @@
     "badge": "Jetzt verfügbar für iOS und Web",
     "titleLine1": "Lerne die Wörter,",
     "titleLine2": "die du wirklich brauchst",
-    "subtitle": "Trage die Wörter ein, die du lernen willst – die KI ergänzt Übersetzung, Lautschrift und Beispielsätze. Üben kannst du sie in 6 Spielmodi, in über 40 Sprachen.",
-    "freeNote": "Kostenlos. Keine Werbung. Keine Abos.",
+    "subtitle": "Trage die Wörter ein, die du lernen willst – die KI ergänzt Übersetzung, Lautschrift und Beispielsätze. Üben kannst du sie in 7 Spielmodi, in über 40 Sprachen.",
+    "freeNote": "Kostenlos starten. Keine Werbung.",
     "webAppButton": "Web-App testen",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
@@ -35,16 +35,26 @@
     "sectionTitle": "Neu bei Calleo",
     "items": [
       {
+        "title": "Satzbau: setz den Satz wieder zusammen",
+        "tag": "PRO",
+        "description": "Ein neuer Übungsmodus für echte Sätze. Du siehst die Übersetzung eines Beispielsatzes, der ein Wort aus deinem Set verwendet, und baust ihn aus Wortbausteinen in der richtigen Reihenfolge wieder auf. Ein paar falsche Wörter sind beigemischt, sodass du nicht per Ausschlussverfahren ans Ziel kommst. Satzbau ist der letzte Schritt eines Komplettdurchlaufs und gehört zu Calleo PRO."
+      },
+      {
+        "title": "Tutor: nutze deine Wörter in einem echten Gespräch",
+        "tag": "PRO · Beta",
+        "description": "Wähle eine Szene, etwa im Café bestellen oder im Hotel einchecken, und dein Tutor spielt die andere Rolle, auf deinem Niveau. Tippe oder sprich deine Antworten und meistere die Szene mit den Wörtern aus deinem Set. Fehler werden sanft korrigiert, ohne die Szene zu unterbrechen, und am Ende siehst du, welche Wörter du benutzt hast, was du wiederholen solltest und neue Wörter für dein Set. Der Tutor ist in der iOS-App als Beta verfügbar und gehört zu Calleo PRO."
+      },
+      {
         "title": "Hören. Schreiben. Zwei neue Übungsarten.",
         "description": "Über Karteikarten, Quiz und Zuordnung hinaus testet Calleo dich jetzt so, wie echte Gespräche es tun. Der Hörmodus spielt das Wort ab und du erkennst es – das trainiert dein Ohr, nicht nur deine Augen. Der Schreibmodus dreht das um: Du siehst die Übersetzung und tippst das Wort aus dem Gedächtnis – für echtes Erinnern statt Multiple-Choice-Raten."
       },
       {
         "title": "Ein Set in Sekunden erstellen, nicht Minuten",
-        "description": "Wortlisten abzutippen ist der langweilige Teil – also überspring ihn. Mit Quick Generate gibst du ein Thema wie „Restaurant“ oder „Reisen“ ein, scannst ein Foto von einer Speisekarte, einem Schild oder einer Seite oder fügst einen Artikel, einen Songtext oder einen Chat ein – und die KI erstellt ein einsatzbereites Vokabelset. Hast du schon ein Set? Erzeuge mit einem Tap weitere passende Wörter, Calleo überspringt automatisch alles, was du schon hast."
+        "description": "Wortlisten abzutippen ist der langweilige Teil – also überspring ihn. Mit Quick Generate gibst du ein Thema wie „Restaurant“ oder „Reisen“ ein, scannst ein Foto von einer Speisekarte, einem Schild oder einer Seite oder fügst einen Artikel, einen Songtext oder einen Chat ein – und die KI erstellt ein einsatzbereites Vokabelset. Hast du schon ein Set? Erzeuge mit einem Tap weitere passende Wörter, Calleo überspringt automatisch alles, was du schon hast. Themen sind kostenlos; Scannen, Einfügen und das Erweitern eines Sets gibt es mit PRO."
       },
       {
         "title": "Lernpfad: geführt von den ersten Wörtern bis zur Fließfähigkeit",
-        "description": "Nicht sicher, was du als Nächstes lernen sollst? Lernpfad ist ein strukturiertes Curriculum über alle sechs GER-Stufen, A1 bis C2 – von Begrüßungen und Zahlen am Anfang bis zu Arbeit, Reisen und abstrakten Themen später. Jeder Schritt ist ein Set, das genau für dich erstellt wurde. Schließ einen Komplettdurchlauf ab (alle sechs Übungsmodi nacheinander, verpasste Wörter kommen im nächsten Modus wieder), und dein nächstes Set wird freigeschaltet."
+        "description": "Nicht sicher, was du als Nächstes lernen sollst? Lernpfad ist ein strukturiertes Curriculum über alle sechs GER-Stufen, A1 bis C2 – von Begrüßungen und Zahlen am Anfang bis zu Arbeit, Reisen und abstrakten Themen später. Jeder Schritt ist ein Set, das genau für dich erstellt wurde. Schließ einen Komplettdurchlauf ab (alle Übungsmodi nacheinander, verpasste Wörter kommen im nächsten Modus wieder), und dein nächstes Set wird freigeschaltet. Kostenlose Konten erhalten zwei Lernpfad-Sets pro Tag, mit PRO gibt es kein Limit."
       }
     ],
     "quickGenerate": {
@@ -65,23 +75,25 @@
     "tiles": {
       "learnYourWay": {
         "title": "Lerne auf deine Art",
-        "description": "Wähle aus 6 interaktiven Lernmodi, die zu deinem individuellen Lernstil passen.",
+        "description": "Wähle aus 7 interaktiven Lernmodi, die zu deinem individuellen Lernstil passen.",
         "modes": [
           "Karteikarten",
           "Zuordnen",
           "Quiz",
           "Lückentext",
           "Hören",
-          "Schreiben"
+          "Schreiben",
+          "Satzbau"
         ],
-        "label": "6 Modi",
+        "label": "7 Modi",
         "hints": [
           "Umdrehen zum Aufdecken",
           "Paare verbinden",
           "Multiple Choice",
           "Satz vervollständigen",
           "Hören und wählen",
-          "Aus dem Gedächtnis tippen"
+          "Aus dem Gedächtnis tippen",
+          "Satz zusammensetzen"
         ]
       },
       "aiPowered": {
@@ -129,7 +141,7 @@
       },
       {
         "title": "Spiel wählen",
-        "desc": "Wähle aus 6 spannenden Spielmodi, die Lernen wie Spielen anfühlen lassen."
+        "desc": "Wähle aus 7 spannenden Spielmodi, die Lernen wie Spielen anfühlen lassen."
       },
       {
         "title": "Fortschritt verfolgen",
@@ -222,22 +234,82 @@
     "pauseLabel": "Automatischen Wechsel pausieren"
   },
   "pricing": {
-    "sectionTitle": "Kostenlos,",
-    "sectionSubtitle": "Keine Werbung. Keine Abos. Keine In-App-Käufe.",
-    "planName": "Alles ist dabei",
-    "planDescription": "Jede Funktion unten steht allen offen. Es gibt keinen Bezahltarif, auf den du upgraden könntest.",
-    "features": [
-      "Unbegrenzt viele Wortsets",
-      "Alle 6 Übungsmodi",
-      "KI-Übersetzungen, Lautschrift und Beispiele",
-      "Der CEFR-Lernpfad, A1 bis C2",
-      "Freigabe-Codes für deine Sets",
-      "Synchronisierung zwischen iOS und Web"
-    ],
-    "ctaButton": "Los geht's",
     "sectionLabel": "Preise",
-    "sectionTitleAccent": "wirklich.",
-    "planLabel": "Ein Tarif"
+    "sectionTitle": "Kostenlos,",
+    "sectionTitleAccent": "oder PRO.",
+    "sectionSubtitle": "Deine eigenen Sets und das Üben bleiben kostenlos, ohne Werbung. PRO bringt echte Sätze, eine natürliche Stimme und keine Tageslimits.",
+    "plans": [
+      {
+        "label": "Monatlich",
+        "price": "$4.99",
+        "per": "/ Monat"
+      },
+      {
+        "label": "Jährlich",
+        "price": "$29.99",
+        "per": "/ Jahr",
+        "note": "Spare 50%"
+      }
+    ],
+    "trialNote": "Jedes Abo beginnt mit 7 Tagen gratis. Kündigst du vor Ende des Gratis-Tests, zahlst du nichts.",
+    "tableLabel": "Vergleich",
+    "free": "Kostenlos",
+    "included": "Enthalten",
+    "notIncluded": "Nicht enthalten",
+    "beta": "Beta",
+    "rows": [
+      {
+        "title": "Sets erstellen und üben",
+        "hint": "Karteikarten, Zuordnen, Quiz, Hören und Schreiben, mit KI-Übersetzungen",
+        "free": true,
+        "pro": true
+      },
+      {
+        "title": "Beispielsätze",
+        "hint": "Ein Satz zu jedem Wort in deinen Sets, passend zu deinem Niveau",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Lückentext und Satzbau",
+        "hint": "Zwei Modi, die deine Wörter in echten Sätzen üben",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Tutor",
+        "beta": true,
+        "hint": "Rollenspiele rund um die Wörter in deinen Sets",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Stimme",
+        "hint": "Wörter und Sätze, so gesprochen, wie ein Mensch sie sagt",
+        "free": "Standard",
+        "pro": "Natürlich"
+      },
+      {
+        "title": "Sets aus Foto oder Text",
+        "hint": "Speisekarte oder Seite scannen, Artikel einfügen oder ein Set erweitern",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Lernen",
+        "hint": "Fertige Sets für dein Niveau, Schritt für Schritt",
+        "free": "2 pro Tag",
+        "pro": "Unbegrenzt"
+      },
+      {
+        "title": "Serienschutz",
+        "hint": "Einen Tag verpassen und die Serie behalten",
+        "free": false,
+        "pro": "2 pro Woche"
+      }
+    ],
+    "ctaButton": "PRO 7 Tage gratis testen",
+    "fine": "PRO wird in der iOS-App verkauft und verlängert sich automatisch, bis du in deinen App-Store-Einstellungen kündigst, spätestens 24 Stunden vor Ende des Zeitraums. Die Preise sind in US-Dollar angegeben und können in deinem Land abweichen."
   },
   "faq": {
     "sectionTitle": "Häufig gestellte Fragen",
@@ -268,7 +340,11 @@
       },
       {
         "q": "Welche Spielmodi bietet Calleo?",
-        "a": "Sechs: Karteikarten, Zuordnung, Quiz, Lückentext, Hören und Schreiben. Beim Hören wird ein Wort vorgespielt, das du erkennen musst; beim Schreiben tippst du das Wort aus dem Gedächtnis."
+        "a": "Sieben. Karteikarten, Zuordnung, Quiz, Hören und Schreiben sind kostenlos; Lückentext und Satzbau gibt es mit PRO. Beim Hören wird ein Wort vorgespielt, das du erkennen musst, beim Schreiben tippst du das Wort aus dem Gedächtnis, und beim Satzbau setzt du einen Satz aus Wortbausteinen wieder zusammen."
+      },
+      {
+        "q": "Was ist Calleo PRO?",
+        "a": "Ein optionales Abo in der iOS-App. Es bringt Beispielsätze auf deine Karteikarten, Lückentext und Satzbau, den Tutor (Beta), eine natürliche Stimme, Sets aus einem Foto oder eingefügtem Text, unbegrenzt viele Lernpfad-Sets und zweimal Serienschutz pro Woche. Es kostet $4.99 im Monat oder $29.99 im Jahr und beginnt mit einem 7-tägigen Gratis-Test."
       },
       {
         "q": "Kann ich Wortlisten aus Wordwall importieren?",
@@ -276,7 +352,7 @@
       },
       {
         "q": "Was ist der CEFR-Lernpfad?",
-        "a": "Lernpfad ist ein geführtes Curriculum über alle sechs GER-Stufen, A1 bis C2. Schließ einen Komplettdurchlauf aller sechs Übungsmodi ab, um das nächste Set freizuschalten."
+        "a": "Lernpfad ist ein geführtes Curriculum über alle sechs GER-Stufen, A1 bis C2. Schließ einen Komplettdurchlauf deiner Übungsmodi ab, um das nächste Set freizuschalten. Kostenlose Konten erhalten zwei Lernpfad-Sets pro Tag, mit PRO gibt es kein Limit."
       }
     ],
     "sectionLabel": "FAQ"
@@ -287,7 +363,7 @@
     "webButton": "Web-App starten",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
-    "disclaimer": "Kostenlos. Keine Werbung. Keine Abos."
+    "disclaimer": "Kostenlos starten. Keine Werbung."
   },
   "footer": {
     "brandName": "Calleo",
@@ -907,7 +983,7 @@
       "title": "Spielmodi",
       "available": {
         "title": "Welche Spielmodi sind verfügbar?",
-        "intro": "Calleo bietet 6 interaktive Lernmodi:",
+        "intro": "Calleo bietet 7 Übungsmodi. Lückentext und Satzbau gibt es mit Calleo PRO:",
         "modes": [
           {
             "bold": "Karteikarten",
@@ -932,6 +1008,10 @@
           {
             "bold": "Schreiben",
             "text": "Du siehst die Übersetzung und tippst das Wort aus dem Gedächtnis"
+          },
+          {
+            "bold": "Satzbau",
+            "text": "Du siehst die Übersetzung eines Satzes und setzt ihn aus Wortbausteinen wieder zusammen"
           }
         ]
       },
@@ -1280,7 +1360,7 @@
       "items": [
         {
           "q": "Ist Calleo kostenlos?",
-          "a": "Ja. Calleo ist komplett kostenlos: keine Werbung, keine Abos, keine In-App-Käufe."
+          "a": "Ja, der Einstieg ist kostenlos, und es gibt keine Werbung. Eigene Sets erstellen und in fünf Modi üben ist kostenlos. Calleo PRO bringt Beispielsätze, Lückentext und Satzbau, den Tutor, eine natürliche Stimme, Sets aus Fotos und Text, einen unbegrenzten Lernpfad und Serienschutz, für $4.99 im Monat oder $29.99 im Jahr nach einem 7-tägigen Gratis-Test."
         },
         {
           "q": "Auf welchen Plattformen ist Calleo verfügbar?",
@@ -1295,8 +1375,8 @@
           "a": "Gastmodus: Ja, vollständig offline nach dem ersten Download. Mit Konto: Internet für die erste Synchronisierung erforderlich, danach eingeschränkter Offline-Zugriff (nur zwischengespeicherte Daten). Wir arbeiten an einem vollständigen Offline-Modus mit Synchronisierung für Kontonutzer!"
         },
         {
-          "q": "Wird Calleo immer kostenlos bleiben?",
-          "a": "Calleo ist kostenlos und es gibt keinen Bezahltarif: keine Werbung, keine Abos, keine In-App-Käufe. Nichts in der App ist hinter einer Zahlung eingeschlossen."
+          "q": "Was passiert ohne PRO mit meinen Sets?",
+          "a": "Sie bleiben deine. Sets erstellen und üben bleibt kostenlos, und nichts, was du erstellt hast, wird dir weggenommen, wenn du nie ein Abo abschließt oder dein PRO endet."
         }
       ]
     },
@@ -1320,15 +1400,15 @@
   },
   "terms": {
     "title": "Nutzungsbedingungen",
-    "lastUpdated": "Zuletzt aktualisiert: 18. September 2026",
+    "lastUpdated": "Zuletzt aktualisiert: 26. Oktober 2026",
     "sections": [
       {
         "title": "Worum es in diesen Bedingungen geht",
         "content": "Calleo ist eine Vokabel-Lern-App von einem unabhängigen Entwickler. Diese Bedingungen gelten für die iOS-App, die Web-App unter app.calleo.xyz und diese Website. Mit der Nutzung von Calleo stimmst du ihnen zu. Wenn du nicht zustimmst, nutze die App bitte nicht."
       },
       {
-        "title": "Calleo ist kostenlos",
-        "content": "Die Nutzung von Calleo kostet nichts. Es gibt keine Werbung, keine Abos und keine In-App-Käufe, also auch nichts abzurechnen, zu kündigen oder zurückzuerstatten. Sollte sich das je ändern, bleibt dir alles erhalten, was du bereits hast, und auf dieser Seite steht es zuerst."
+        "title": "Kostenlos und PRO",
+        "content": "Calleo kann kostenlos heruntergeladen werden und enthält keine Werbung. Eigene Sets zu erstellen und sie in Karteikarten, Zuordnen, Quiz, Hören und Schreiben zu üben bleibt kostenlos. Calleo PRO ist ein optionales Abo, das in der iOS-App über Apple gekauft wird und die in unserem Preisbereich aufgeführten Funktionen hinzufügt. Es verlängert sich am Ende jedes monatlichen oder jährlichen Zeitraums automatisch, bis du es in deinen App-Store-Kontoeinstellungen kündigst, spätestens 24 Stunden vor Ende des Zeitraums. Ein kostenloser Testzeitraum wird, falls angeboten, mit seinem Ende zu einem kostenpflichtigen Abo, sofern du nicht vorher kündigst. Apple wickelt Zahlungen, Kündigungen und Erstattungen nach seinen eigenen Bedingungen ab. Die Sets, die du erstellt hast, bleiben deine, ob du PRO hast oder nicht."
       },
       {
         "title": "Dein Konto und deine Sets",

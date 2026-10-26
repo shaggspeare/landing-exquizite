@@ -2,7 +2,7 @@
 
 > Calleo is a language-learning app for creating custom vocabulary word sets and practicing them through interactive games. It supports 40+ languages, generates word pairs with AI, and syncs progress across iOS and web.
 
-Calleo is completely free: no ads, no subscriptions and no in-app purchases. It is available as a native iOS app and a web app; with an account, sets and progress sync across both.
+Calleo is free to start and has no ads; Calleo PRO is an optional subscription in the iOS app. It is available as a native iOS app and a web app; with an account, sets and progress sync across both.
 
 ## Product
 
@@ -15,8 +15,9 @@ Calleo is completely free: no ads, no subscriptions and no in-app purchases. It 
 - AI-powered word generation: instantly generate vocabulary word pairs and translations for any topic
 - Quick Generate: turn a topic (e.g. "restaurant," "travel"), a photo of a menu, sign or page, or pasted text (an article, lyrics, a chat) into a ready-to-use vocabulary set, with AI skipping words you already have
 - Wordwall Import: import existing word sets directly from Wordwall
-- 6 interactive learning modes: Flashcards, Match, Quiz, Fill in the Blank, Listening, Writing
-- Learn (CEFR Path): a guided, auto-progressing curriculum spanning all six CEFR levels (A1 through C2), unlocking the next focused set after a Full run (all six practice modes back to back)
+- 7 interactive learning modes: Flashcards, Match, Quiz, Listening and Writing (free), plus Fill in the Blank and Build (PRO). Build shows the translation of an example sentence and you put the sentence back together from word bricks, with a few decoys mixed in
+- Tutor (Beta, PRO, iOS): pick a scene and hold a role-play conversation at your level, typed or spoken, using the words from one of your sets; mistakes are corrected gently, and a recap shows the words you used and new words to add
+- Learn (CEFR Path): a guided, auto-progressing curriculum spanning all six CEFR levels (A1 through C2), unlocking the next focused set after a Full run (every practice mode back to back)
 - Word Practice: swipe-based quick review of known/unknown words
 - Custom word sets: create, edit, and organize vocabulary lists manually or via AI
 - Sharing: turn any set into a share code; anyone with the code can preview the set and copy it into their own collection, and the owner sees view and copy counts (there is no public discovery feed)
@@ -26,7 +27,9 @@ Calleo is completely free: no ads, no subscriptions and no in-app purchases. It 
 
 ## Pricing
 
-Calleo is free. There are no ads, no subscriptions, no in-app purchases and no paid tier. Unlimited word sets, all 6 game modes, AI generation, sharing and cross-platform sync are available to everyone.
+Calleo is free to start and has no ads. Free: unlimited word sets, Flashcards, Match, Quiz, Listening and Writing, AI translations, topic-based Quick Generate, sharing, cross-platform sync, a standard voice and two Learn sets a day.
+
+Calleo PRO ($4.99 a month or $29.99 a year in US dollars, with a 7-day free trial; prices may differ by country) adds: example sentences for every word, Fill in the Blank and Build, the Tutor (Beta), a natural voice, sets from a photo, pasted text or an existing set, unlimited Learn sets and two Streak Freezes a week. PRO is bought in the iOS app through Apple and renews until cancelled in App Store settings.
 
 ## Support & policies
 

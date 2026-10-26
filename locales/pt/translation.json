@@ -4,7 +4,7 @@
     "links": {
       "features": "Recursos",
       "howItWorks": "Como funciona",
-      "pricing": "Grátis",
+      "pricing": "Preços",
       "getApp": "Baixar o app",
       "downloadApp": "Baixar o app",
       "faq": "FAQ"
@@ -14,8 +14,8 @@
     "badge": "Disponível agora no iOS e na Web",
     "titleLine1": "Aprenda as palavras",
     "titleLine2": "de que você realmente precisa",
-    "subtitle": "Adicione as palavras que quer aprender e a IA completa a tradução, a transcrição e as frases de exemplo. Depois pratique em 6 modos de jogo, em mais de 40 idiomas.",
-    "freeNote": "Grátis. Sem anúncios. Sem assinaturas.",
+    "subtitle": "Adicione as palavras que quer aprender e a IA completa a tradução, a transcrição e as frases de exemplo. Depois pratique em 7 modos de jogo, em mais de 40 idiomas.",
+    "freeNote": "Grátis para começar. Sem anúncios.",
     "webAppButton": "Experimentar na Web",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
@@ -35,16 +35,26 @@
     "sectionTitle": "Novidades no Calleo",
     "items": [
       {
+        "title": "Construir: monte a frase de novo",
+        "tag": "PRO",
+        "description": "Um novo modo de prática com frases reais. Você vê a tradução de uma frase de exemplo que usa uma palavra do seu set e a reconstrói com blocos de palavras, na ordem certa. Algumas palavras falsas vêm misturadas, então não dá para chegar lá por eliminação. Construir é a última etapa de uma rodada completa e faz parte do Calleo PRO."
+      },
+      {
+        "title": "Tutor: use suas palavras numa conversa de verdade",
+        "tag": "PRO · Beta",
+        "description": "Escolha uma cena, como pedir num café ou fazer check-in num hotel, e seu Tutor faz o outro papel, no seu nível. Digite ou fale suas respostas e conclua a cena usando as palavras do seu set. Os erros são corrigidos com gentileza, sem interromper a cena, e no final você vê quais palavras usou, o que vale revisar e palavras novas para adicionar ao seu set. O Tutor está em Beta no app iOS e faz parte do Calleo PRO."
+      },
+      {
         "title": "Ouça. Escreva. Duas novas formas de praticar.",
         "description": "Além de flashcards, quizzes e jogos de memória, o Calleo agora testa você como uma conversa real faria. O modo Escuta reproduz a palavra em voz alta e você a identifica, treinando seu ouvido, não só seus olhos. O modo Escrita inverte tudo: você vê a tradução e digita a palavra de memória, criando memorização real em vez de adivinhação de múltipla escolha."
       },
       {
         "title": "Crie um set em segundos, não minutos",
-        "description": "Digitar listas de palavras é a parte chata, então pule essa etapa. Com o Geração Rápida, digite um tema como “restaurante” ou “viagem”, escaneie a foto de um cardápio, uma placa ou uma página, ou cole um artigo, uma letra de música ou uma conversa, e a IA cria um set de vocabulário pronto para usar. Já tem um set em andamento? Gere mais palavras relacionadas com um toque, e o Calleo pula automaticamente o que você já tem."
+        "description": "Digitar listas de palavras é a parte chata, então pule essa etapa. Com o Geração Rápida, digite um tema como “restaurante” ou “viagem”, escaneie a foto de um cardápio, uma placa ou uma página, ou cole um artigo, uma letra de música ou uma conversa, e a IA cria um set de vocabulário pronto para usar. Já tem um set em andamento? Gere mais palavras relacionadas com um toque, e o Calleo pula automaticamente o que você já tem. Temas são grátis; escanear, colar e adicionar palavras a um set fazem parte do PRO."
       },
       {
         "title": "Aprender: um caminho guiado das primeiras palavras até a fluência",
-        "description": "Não sabe o que estudar a seguir? Aprender é um currículo estruturado que abrange os seis níveis do CEFR, de A1 a C2, começando com saudações e números e avançando para trabalho, viagens e temas abstratos. Cada etapa é um set focado, gerado só para você. Termine uma rodada completa (os seis modos de prática em sequência; as palavras que você errar voltam no modo seguinte) e o seu próximo set é desbloqueado."
+        "description": "Não sabe o que estudar a seguir? Aprender é um currículo estruturado que abrange os seis níveis do CEFR, de A1 a C2, começando com saudações e números e avançando para trabalho, viagens e temas abstratos. Cada etapa é um set focado, gerado só para você. Termine uma rodada completa (todos os modos de prática em sequência; as palavras que você errar voltam no modo seguinte) e o seu próximo set é desbloqueado. Contas grátis têm dois sets de Aprender por dia; com o PRO não há limite."
       }
     ],
     "quickGenerate": {
@@ -65,23 +75,25 @@
     "tiles": {
       "learnYourWay": {
         "title": "Aprenda do seu jeito",
-        "description": "Escolha entre 6 modos de aprendizado interativos que combinam com seu estilo único.",
+        "description": "Escolha entre 7 modos de aprendizado interativos que combinam com seu estilo único.",
         "modes": [
           "Flashcards",
           "Combinar",
           "Quiz",
           "Preencher Lacunas",
           "Escuta",
-          "Escrita"
+          "Escrita",
+          "Construir"
         ],
-        "label": "6 modos",
+        "label": "7 modos",
         "hints": [
           "Vire para revelar",
           "Ligue os pares",
           "Múltipla escolha",
           "Complete a frase",
           "Ouça e escolha",
-          "Digite de memória"
+          "Digite de memória",
+          "Monte a frase"
         ]
       },
       "aiPowered": {
@@ -129,7 +141,7 @@
       },
       {
         "title": "Escolha o jogo",
-        "desc": "Escolha entre 6 modos de jogo envolventes que tornam o aprendizado divertido."
+        "desc": "Escolha entre 7 modos de jogo envolventes que tornam o aprendizado divertido."
       },
       {
         "title": "Acompanhe o progresso",
@@ -222,22 +234,82 @@
     "pauseLabel": "Pausar rotação automática"
   },
   "pricing": {
-    "sectionTitle": "Grátis,",
-    "sectionSubtitle": "Sem anúncios. Sem assinaturas. Sem compras no app.",
-    "planName": "Tudo está incluído",
-    "planDescription": "Todos os recursos abaixo estão abertos a qualquer pessoa. Não existe plano pago para o qual migrar.",
-    "features": [
-      "Conjuntos de palavras ilimitados",
-      "Todos os 6 modos de prática",
-      "Traduções, transcrições e exemplos com IA",
-      "A trilha CEFR, de A1 a C2",
-      "Códigos de compartilhamento para seus conjuntos",
-      "Sincronização entre iOS e web"
-    ],
-    "ctaButton": "Começar",
     "sectionLabel": "Preços",
-    "sectionTitleAccent": "de verdade.",
-    "planLabel": "Plano único"
+    "sectionTitle": "Grátis,",
+    "sectionTitleAccent": "ou PRO.",
+    "sectionSubtitle": "Seus próprios sets e a prática com eles continuam grátis, sem anúncios. O PRO acrescenta frases reais e uma voz natural, e tira os limites diários.",
+    "plans": [
+      {
+        "label": "Mensal",
+        "price": "$4.99",
+        "per": "/ mês"
+      },
+      {
+        "label": "Anual",
+        "price": "$29.99",
+        "per": "/ ano",
+        "note": "Economize 50%"
+      }
+    ],
+    "trialNote": "Todo plano começa com 7 dias grátis. Cancele antes do fim do teste e você não paga nada.",
+    "tableLabel": "Comparar",
+    "free": "Grátis",
+    "included": "Incluído",
+    "notIncluded": "Não incluído",
+    "beta": "Beta",
+    "rows": [
+      {
+        "title": "Crie e pratique sets",
+        "hint": "Flashcards, Combinar, Quiz, Escuta e Escrita, com traduções por IA",
+        "free": true,
+        "pro": true
+      },
+      {
+        "title": "Frases de exemplo",
+        "hint": "Uma frase para cada palavra dos seus sets, escrita no seu nível",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Preencher Lacunas e Construir",
+        "hint": "Dois modos para praticar suas palavras em frases reais",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Tutor",
+        "beta": true,
+        "hint": "Conversas encenadas com as palavras dos seus sets",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Voz",
+        "hint": "Palavras e frases lidas do jeito que uma pessoa fala",
+        "free": "Padrão",
+        "pro": "Natural"
+      },
+      {
+        "title": "Sets a partir de foto ou texto",
+        "hint": "Escaneie um cardápio ou uma página, cole um artigo ou amplie um dos seus sets",
+        "free": false,
+        "pro": true
+      },
+      {
+        "title": "Aprender",
+        "hint": "Sets prontos para o seu nível, um passo de cada vez",
+        "free": "2 por dia",
+        "pro": "Ilimitado"
+      },
+      {
+        "title": "Protetor de sequência",
+        "hint": "Perca um dia e mantenha sua sequência",
+        "free": false,
+        "pro": "2 por semana"
+      }
+    ],
+    "ctaButton": "Experimente o PRO grátis por 7 dias",
+    "fine": "O PRO é vendido no app iOS e renova automaticamente até você cancelar nos ajustes da App Store, com pelo menos 24 horas de antecedência do fim do período. Os preços estão em dólares americanos e podem ser diferentes no seu país."
   },
   "faq": {
     "sectionTitle": "Perguntas frequentes",
@@ -268,7 +340,11 @@
       },
       {
         "q": "Quais modos de jogo o Calleo oferece?",
-        "a": "Seis: Flashcards, Jogo da Memória, Quiz, Preencher Lacunas, Escuta e Escrita. Escuta reproduz uma palavra para você identificar; Escrita pede que você digite a palavra de memória."
+        "a": "Sete. Flashcards, Combinar, Quiz, Escuta e Escrita são grátis; Preencher Lacunas e Construir fazem parte do PRO. Escuta reproduz uma palavra para você identificar, Escrita pede que você digite a palavra de memória e Construir pede que você monte uma frase de novo com blocos de palavras."
+      },
+      {
+        "q": "O que é o Calleo PRO?",
+        "a": "Uma assinatura opcional no app iOS. Ela acrescenta frases de exemplo nos seus flashcards, Preencher Lacunas e Construir, o Tutor (Beta), uma voz natural, sets a partir de uma foto ou de um texto colado, sets de Aprender ilimitados e dois protetores de sequência por semana. Custa $4.99 por mês ou $29.99 por ano e começa com um teste grátis de 7 dias."
       },
       {
         "q": "Posso importar listas de palavras do Wordwall?",
@@ -276,7 +352,7 @@
       },
       {
         "q": "O que é o caminho de aprendizado do CEFR?",
-        "a": "Aprender é um currículo guiado que abrange os seis níveis do CEFR, de A1 a C2. Termine uma rodada completa dos seis modos de prática para desbloquear o próximo set focado."
+        "a": "Aprender é um currículo guiado que abrange os seis níveis do CEFR, de A1 a C2. Termine uma rodada completa dos seus modos de prática para desbloquear o próximo set focado. Contas grátis têm dois sets de Aprender por dia; o PRO não tem limite."
       }
     ],
     "sectionLabel": "FAQ"
@@ -287,7 +363,7 @@
     "webButton": "Abrir App Web",
     "appStoreUrl": "https://apps.apple.com/app/id6759112720",
     "webAppUrl": "https://app.calleo.xyz/",
-    "disclaimer": "Grátis. Sem anúncios. Sem assinaturas."
+    "disclaimer": "Grátis para começar. Sem anúncios."
   },
   "footer": {
     "brandName": "Calleo",
@@ -907,7 +983,7 @@
       "title": "Modos de Jogo",
       "available": {
         "title": "Quais modos de jogo estão disponíveis?",
-        "intro": "O Calleo oferece 6 modos de aprendizado interativos:",
+        "intro": "O Calleo oferece 7 modos de prática. Preencher Lacunas e Construir fazem parte do Calleo PRO:",
         "modes": [
           {
             "bold": "Flashcards",
@@ -932,6 +1008,10 @@
           {
             "bold": "Escrita",
             "text": "Você vê a tradução e digita a palavra de memória"
+          },
+          {
+            "bold": "Construir",
+            "text": "Você vê a tradução de uma frase e a monta de novo com blocos de palavras"
           }
         ]
       },
@@ -1280,7 +1360,7 @@
       "items": [
         {
           "q": "O Calleo é gratuito?",
-          "a": "Sim. O Calleo é totalmente grátis: sem anúncios, sem assinaturas e sem compras no app."
+          "a": "Sim, para começar, e sem anúncios. Criar seus próprios sets e praticá-los em cinco modos é grátis. O Calleo PRO acrescenta frases de exemplo, Preencher Lacunas e Construir, o Tutor, uma voz natural, sets a partir de fotos e textos, Aprender ilimitado e protetores de sequência, por $4.99 por mês ou $29.99 por ano após um teste grátis de 7 dias."
         },
         {
           "q": "Em quais plataformas o Calleo está disponível?",
@@ -1295,8 +1375,8 @@
           "a": "Modo Visitante: Sim, totalmente offline após o download inicial. Com Conta: Requer internet para sincronização inicial, depois acesso offline limitado (apenas dados em cache). Estamos trabalhando no modo offline completo com sincronização para usuários com conta!"
         },
         {
-          "q": "O Calleo será sempre gratuito?",
-          "a": "O Calleo é grátis e não há plano pago: sem anúncios, sem assinaturas e sem compras no app. Nada no aplicativo fica travado atrás de um pagamento."
+          "q": "O que acontece com meus sets sem o PRO?",
+          "a": "Eles continuam seus. Criar e praticar sets continua grátis, e nada do que você criou é tirado de você se nunca assinar ou se o seu PRO terminar."
         }
       ]
     },
@@ -1320,15 +1400,15 @@
   },
   "terms": {
     "title": "Termos de Serviço",
-    "lastUpdated": "Última atualização: 18 de setembro de 2026",
+    "lastUpdated": "Última atualização: 26 de outubro de 2026",
     "sections": [
       {
         "title": "O que estes termos cobrem",
         "content": "O Calleo é um aplicativo de aprendizado de vocabulário feito por um desenvolvedor independente. Estes termos valem para o app de iOS, para o app web em app.calleo.xyz e para este site. Ao usar o Calleo, você os aceita. Se não concordar, não use o aplicativo."
       },
       {
-        "title": "O Calleo é grátis",
-        "content": "Usar o Calleo não custa nada. Não há anúncios, assinaturas nem compras no app, então não existe nada a cobrar, cancelar ou reembolsar. Se isso mudar algum dia, tudo o que você já tem continua disponível e esta página avisará primeiro."
+        "title": "Grátis e PRO",
+        "content": "O Calleo é grátis para baixar e não tem anúncios. Criar seus próprios sets e praticá-los em Flashcards, Combinar, Quiz, Escuta e Escrita continua grátis. O Calleo PRO é uma assinatura opcional, comprada no app iOS pela Apple, que acrescenta os recursos listados na nossa seção de preços. Ela renova automaticamente ao fim de cada período mensal ou anual até você cancelá-la nas configurações da sua conta da App Store, com pelo menos 24 horas de antecedência do fim do período. Um teste grátis, quando oferecido, se torna uma assinatura paga ao terminar, a menos que você cancele antes. A Apple cuida dos pagamentos, cancelamentos e reembolsos de acordo com os próprios termos. Os sets que você criou continuam seus, tendo ou não o PRO."
       },
       {
         "title": "Sua conta e seus conjuntos",

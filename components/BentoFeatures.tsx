@@ -1,6 +1,6 @@
 import React from 'react';
 import { useData } from '../hooks/useData';
-import { ICON_SRC, Icon, Lbl, ModeDisc, Phone, SectionHead, pad, vars } from './ui';
+import { ICON_SRC, Icon, Lbl, MODES, ModeDisc, Phone, SectionHead, pad, vars } from './ui';
 
 const Head: React.FC<{ label: string; title: string; description: string }> = ({ label, title, description }) => (
   <div className="tile-head">
@@ -26,7 +26,7 @@ const BentoFeatures: React.FC = () => {
               <div className="fan-in">
                 {t.learnYourWay.modes.map((mode: string, k: number) => (
                   <div key={k} className="mc" style={vars({ '--k': k })}>
-                    <span className="mi">{pad(k + 1)}</span>
+                    <span className="mi">{MODES[k].pro && <em className="pro-tag">PRO</em>}{pad(k + 1)}</span>
                     <ModeDisc k={k} />
                     <b>{mode}</b>
                     <small>{t.learnYourWay.hints[k]}</small>
